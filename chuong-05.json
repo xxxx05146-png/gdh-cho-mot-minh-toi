@@ -1,0 +1,3395 @@
+{
+  "schema_version": "gdh.chapter.v1",
+  "chapter_id": 5,
+  "chapter_title": "Tổ chức hoạt động trải nghiệm ở nhà trường phổ thông",
+  "mode": "C",
+  "revision": 2,
+  "book_sha256": "5b810803012dc85acce320091e79d2089631d4c837ac801f253f0329ae449f5d",
+  "coverage": [
+    {
+      "section": "5.1. Bản chất của hoạt động trải nghiệm ở nhà trường phổ thông",
+      "objective": "Nhận ra cách cá nhân tích lũy kinh nghiệm. Phân biệt điều được kế thừa với điều được đổi mới.",
+      "question_ids": [
+        "gdh-c05-q01",
+        "gdh-c05-q21"
+      ]
+    },
+    {
+      "section": "5.2.1. Mục tiêu hoạt động trải nghiệm",
+      "objective": "Xác định yêu cầu tự rèn ở tiểu học. Nhận ra bước chuyển từ THCS lên THPT. Phân biệt thích ứng với định hướng nghề nghiệp.",
+      "question_ids": [
+        "gdh-c05-q02",
+        "gdh-c05-q23",
+        "gdh-c05-q24"
+      ]
+    },
+    {
+      "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+      "objective": "Gắn việc chọn hướng nghề với hoạt động tiếp theo. Ghi nhớ giới hạn của tính mở khi xây dựng chủ đề. Phân biệt mạch nội dung bằng mục đích của nhiệm vụ. So sánh trọng tâm nội dung ở ba cấp học. Xác định căn cứ tự chọn ngành nghề ở THPT.",
+      "question_ids": [
+        "gdh-c05-q03",
+        "gdh-c05-q04",
+        "gdh-c05-q25",
+        "gdh-c05-q26",
+        "gdh-c05-q27"
+      ]
+    },
+    {
+      "section": "5.3. Phương thức tổ chức hoạt động trải nghiệm ở nhà trường phổ thông",
+      "objective": "Nhận diện hai kĩ năng hình thành từ việc vận dụng kinh nghiệm.",
+      "question_ids": [
+        "gdh-c05-q05"
+      ]
+    },
+    {
+      "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+      "objective": "Nhớ tiêu chí chọn người điều khiển hội thảo. Phân biệt phần việc của người điều khiển với giáo viên. Xác định hai phía được ghi nhận trong biên bản diễn đàn. Xác định giá trị giáo dục của việc công bố kết quả trò chơi. Nhận diện chất liệu xây dựng kịch bản. Dự phòng diễn biến khi tập sân khấu tương tác. Chọn chủ đề khơi gợi tranh luận trên diễn đàn. Chọn mức hỗ trợ khi thảo luận hội thảo bị ngắt quãng. Phân biệt điều hành lượt chơi với đánh giá cuối trò chơi. Chọn diễn viên phù hợp với sân khấu tương tác.",
+      "question_ids": [
+        "gdh-c05-q06",
+        "gdh-c05-q07",
+        "gdh-c05-q08",
+        "gdh-c05-q09",
+        "gdh-c05-q10",
+        "gdh-c05-q11",
+        "gdh-c05-q28",
+        "gdh-c05-q29",
+        "gdh-c05-q30",
+        "gdh-c05-q31"
+      ]
+    },
+    {
+      "section": "5.3.2. Hình thức khám phá",
+      "objective": "Phân biệt tiền trạm với lập kế hoạch tham quan. Giữ đúng trọng tâm khi chuyến tham quan phát sinh thay đổi.",
+      "question_ids": [
+        "gdh-c05-q33",
+        "gdh-c05-q34"
+      ]
+    },
+    {
+      "section": "5.3.3. Hình thức cống hiến",
+      "objective": "Xác định ý nghĩa của tổng kết lao động công ích. Phân biệt dự kiến điều kiện và huy động nguồn lực. Phân biệt chuẩn bị lao động công ích với hướng dẫn tại chỗ.",
+      "question_ids": [
+        "gdh-c05-q13",
+        "gdh-c05-q35",
+        "gdh-c05-q36"
+      ]
+    },
+    {
+      "section": "5.3.4. Hình thức nghiên cứu",
+      "objective": "Nhận diện thành phần của đề cương nghiên cứu. Phân biệt các bản viết khi báo cáo nghiên cứu. Đối chiếu trình tự xử lí hai loại thông tin nghiên cứu. Phân biệt nghiệm thu với triển khai ứng dụng.",
+      "question_ids": [
+        "gdh-c05-q14",
+        "gdh-c05-q15",
+        "gdh-c05-q37",
+        "gdh-c05-q38"
+      ]
+    },
+    {
+      "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+      "objective": "Xác định căn cứ thiết kế tiết sinh hoạt lớp. Xác định căn cứ tổ chức câu lạc bộ. Phân biệt chức năng của ba phần sinh hoạt. Phân tích quan hệ giữa hoạt động thường xuyên và định kì.",
+      "question_ids": [
+        "gdh-c05-q16",
+        "gdh-c05-q17",
+        "gdh-c05-q40",
+        "gdh-c05-q41"
+      ]
+    },
+    {
+      "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+      "objective": "Nắm nhiệm vụ suy ngẫm khi lập hồ sơ. Phân biệt danh mục công cụ đánh giá nhận thức và hành vi. Phân biệt phương pháp theo đối tượng ghi nhận. Xác định cấp độ mô tả trong phiếu đánh giá sản phẩm. Phân biệt đánh giá cả hồ sơ với chấm từng sản phẩm. Xác định điều kiện của phương pháp trao đổi ý kiến.",
+      "question_ids": [
+        "gdh-c05-q18",
+        "gdh-c05-q42",
+        "gdh-c05-q43",
+        "gdh-c05-q44",
+        "gdh-c05-q45",
+        "gdh-c05-q46"
+      ]
+    },
+    {
+      "section": "5.5.1. Năng lực của đội ngũ cán bộ quản lí và giáo viên",
+      "objective": "Phân biệt điều kiện tâm lí với năng lực tổ chức.",
+      "question_ids": [
+        "gdh-c05-q19"
+      ]
+    },
+    {
+      "section": "5.5.2. Cơ sở vật chất, thiết bị, phương tiện giáo dục",
+      "objective": "Đối chiếu điều kiện tổ chức với khả năng huy động nguồn lực.",
+      "question_ids": [
+        "gdh-c05-q39"
+      ]
+    },
+    {
+      "section": "5.6.1. Xác định chủ đề, mục tiêu, yêu cầu cần đạt của chủ đề",
+      "objective": "Kiểm tra độ khớp giữa tên chủ đề và yêu cầu cần đạt.",
+      "question_ids": [
+        "gdh-c05-q32"
+      ]
+    },
+    {
+      "section": "5.6.3. Lựa chọn hình thức, phương pháp, phương tiện tổ chức chủ đề",
+      "objective": "Nhận diện cách phối hợp phương pháp trong cùng hoạt động.",
+      "question_ids": [
+        "gdh-c05-q12"
+      ]
+    },
+    {
+      "section": "5.6.4. Chuẩn bị tổ chức chủ đề hoạt động trải nghiệm",
+      "objective": "Phân biệt công việc của giáo viên và của nhóm học sinh.",
+      "question_ids": [
+        "gdh-c05-q49"
+      ]
+    },
+    {
+      "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+      "objective": "Ghi nhớ mục đích của tự đánh giá cuối chủ đề. Phân biệt kết nối kinh nghiệm với chiêm nghiệm. Xác định tính linh hoạt của thời điểm đánh giá. Xác định trách nhiệm theo dõi nhiệm vụ ở nhà. Phân biệt các bước bên trong một hoạt động.",
+      "question_ids": [
+        "gdh-c05-q20",
+        "gdh-c05-q22",
+        "gdh-c05-q47",
+        "gdh-c05-q48",
+        "gdh-c05-q50"
+      ]
+    }
+  ],
+  "review_objectives": [
+    {
+      "start_line": 1495,
+      "objective": "Trình bày mục tiêu, nội dung, hình thức, phương pháp và đánh giá kết quả hoạt động trải nghiệm trong nhà trường phổ thông.",
+      "question_ids": [
+        "gdh-c05-q01",
+        "gdh-c05-q02",
+        "gdh-c05-q03",
+        "gdh-c05-q04",
+        "gdh-c05-q05",
+        "gdh-c05-q06",
+        "gdh-c05-q07",
+        "gdh-c05-q08",
+        "gdh-c05-q09",
+        "gdh-c05-q10",
+        "gdh-c05-q11",
+        "gdh-c05-q12",
+        "gdh-c05-q13",
+        "gdh-c05-q14",
+        "gdh-c05-q15",
+        "gdh-c05-q16",
+        "gdh-c05-q17",
+        "gdh-c05-q18",
+        "gdh-c05-q19",
+        "gdh-c05-q21",
+        "gdh-c05-q23",
+        "gdh-c05-q24",
+        "gdh-c05-q25",
+        "gdh-c05-q26",
+        "gdh-c05-q27",
+        "gdh-c05-q28",
+        "gdh-c05-q29",
+        "gdh-c05-q30",
+        "gdh-c05-q31",
+        "gdh-c05-q33",
+        "gdh-c05-q34",
+        "gdh-c05-q35",
+        "gdh-c05-q36",
+        "gdh-c05-q37",
+        "gdh-c05-q38",
+        "gdh-c05-q39",
+        "gdh-c05-q40",
+        "gdh-c05-q41",
+        "gdh-c05-q42",
+        "gdh-c05-q43",
+        "gdh-c05-q44",
+        "gdh-c05-q45",
+        "gdh-c05-q46"
+      ]
+    },
+    {
+      "start_line": 1497,
+      "objective": "Tìm hiểu chương trình Hoạt động trải nghiệm và Hoạt động trải nghiệm, hướng nghiệp theo cấp học, lập bảng mô tả mục tiêu, mạch nội dung, nội dung cụ thể và yêu cầu cần đạt, dự kiến hình thức, phương pháp tổ chức và đánh giá kết quả hoạt động trải nghiệm ở một lớp cụ thể.",
+      "question_ids": [
+        "gdh-c05-q02",
+        "gdh-c05-q03",
+        "gdh-c05-q04",
+        "gdh-c05-q23",
+        "gdh-c05-q24",
+        "gdh-c05-q25",
+        "gdh-c05-q26",
+        "gdh-c05-q27",
+        "gdh-c05-q32",
+        "gdh-c05-q40",
+        "gdh-c05-q41"
+      ]
+    },
+    {
+      "start_line": 1499,
+      "objective": "Sơ đồ hóa và giải thích quy trình thiết kế hoạt động trải nghiệm theo chủ đề ở trường phổ thông.",
+      "question_ids": [
+        "gdh-c05-q12",
+        "gdh-c05-q16",
+        "gdh-c05-q20",
+        "gdh-c05-q22",
+        "gdh-c05-q32",
+        "gdh-c05-q47",
+        "gdh-c05-q48",
+        "gdh-c05-q49",
+        "gdh-c05-q50"
+      ]
+    },
+    {
+      "start_line": 1501,
+      "objective": "Nhận xét thực trạng tổ chức hoạt động trải nghiệm ở một trường phổ thông cụ thể.",
+      "question_ids": [
+        "gdh-c05-q21",
+        "gdh-c05-q26",
+        "gdh-c05-q29",
+        "gdh-c05-q30",
+        "gdh-c05-q31",
+        "gdh-c05-q34",
+        "gdh-c05-q35",
+        "gdh-c05-q36",
+        "gdh-c05-q39",
+        "gdh-c05-q40",
+        "gdh-c05-q41",
+        "gdh-c05-q43",
+        "gdh-c05-q44",
+        "gdh-c05-q45",
+        "gdh-c05-q46"
+      ]
+    },
+    {
+      "start_line": 1503,
+      "objective": "Thiết kế và tổ chức hoạt động trải nghiệm theo chủ đề.",
+      "question_ids": [
+        "gdh-c05-q05",
+        "gdh-c05-q12",
+        "gdh-c05-q16",
+        "gdh-c05-q19",
+        "gdh-c05-q20",
+        "gdh-c05-q22",
+        "gdh-c05-q25",
+        "gdh-c05-q28",
+        "gdh-c05-q32",
+        "gdh-c05-q39",
+        "gdh-c05-q40",
+        "gdh-c05-q41",
+        "gdh-c05-q42",
+        "gdh-c05-q47",
+        "gdh-c05-q48",
+        "gdh-c05-q49",
+        "gdh-c05-q50"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "gdh-c05-q01",
+      "number": 1,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.1. Bản chất của hoạt động trải nghiệm ở nhà trường phổ thông",
+          "start_line": 1065,
+          "end_line": 1065,
+          "quote": "Trải nghiệm được hiểu là một quá trình cá nhân thu thập, tích lũy kiến thức, kĩ năng thông qua việc quan sát, làm, cảm nhận, chiêm nghiệm và hình thành xúc cảm, kinh nghiệm mới, qua đó thu nhận được kiến thức và kinh nghiệm sống cho bản thân, phát triển phẩm chất và năng lực, góp phần hoàn thiện nhân cách."
+        }
+      ],
+      "learning_objective": "Nhận ra cách cá nhân tích lũy kinh nghiệm",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Có thể dựa vào một dấu hiệu để nhận ra cách cá nhân tích lũy kinh nghiệm."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-a25d99bc96",
+              "text": "phân công"
+            },
+            {
+              "id": "b1-8a5f974412",
+              "text": "tranh luận"
+            },
+            {
+              "id": "b1-2e83f3a344",
+              "text": "chiêm nghiệm"
+            },
+            {
+              "id": "b1-954f8d7fb6",
+              "text": "thuyết trình"
+            }
+          ],
+          "correct_option_id": "b1-2e83f3a344"
+        }
+      ],
+      "stem": "Trải nghiệm được hiểu là một quá trình cá nhân thu thập, tích lũy kiến thức, kĩ năng thông qua việc quan sát, làm, cảm nhận, {{b1}} và hình thành xúc cảm, kinh nghiệm mới, qua đó thu nhận được kiến thức và kinh nghiệm sống cho bản thân, phát triển phẩm chất và năng lực, góp phần hoàn thiện nhân cách.",
+      "explanation": {
+        "correct": "Trải nghiệm còn đòi hỏi người học suy ngẫm về điều đã làm, đã cảm nhận. Chỉ kể lại sự kiện chưa thể hiện được thao tác này.",
+        "distractors": {
+          "b1-a25d99bc96": "Ô 1 trong đoạn trích là “chiêm nghiệm”. Trải nghiệm còn đòi hỏi người học suy ngẫm về điều đã làm, đã cảm nhận. Chỉ kể lại sự kiện chưa thể hiện được thao tác này.",
+          "b1-954f8d7fb6": "Ô 1 trong đoạn trích là “chiêm nghiệm”. Trải nghiệm còn đòi hỏi người học suy ngẫm về điều đã làm, đã cảm nhận. Chỉ kể lại sự kiện chưa thể hiện được thao tác này.",
+          "b1-8a5f974412": "Ô 1 trong đoạn trích là “chiêm nghiệm”. Trải nghiệm còn đòi hỏi người học suy ngẫm về điều đã làm, đã cảm nhận. Chỉ kể lại sự kiện chưa thể hiện được thao tác này."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q02",
+      "number": 2,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.2.1. Mục tiêu hoạt động trải nghiệm",
+          "start_line": 1075,
+          "end_line": 1075,
+          "quote": "Mục tiêu hoạt động trải nghiệm cấp tiểu học hình thành cho học sinh thói quen tích cực trong cuộc sống hằng ngày, chăm chỉ lao động; thực hiện trách nhiệm của người học sinh ở nhà, ở trường và địa phương; biết tự đánh giá và tự điều chỉnh bản thân; hình thành những hành vi giao tiếp, ứng xử có văn hoá; có ý thức hợp tác nhóm và hình thành được năng lực giải quyết vấn đề."
+        }
+      ],
+      "learning_objective": "Xác định yêu cầu tự rèn ở tiểu học",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định yêu cầu tự rèn ở tiểu học."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-10ec0b7137",
+              "text": "tự xếp loại"
+            },
+            {
+              "id": "b1-a37362600e",
+              "text": "tự đánh giá"
+            },
+            {
+              "id": "b1-30050308fe",
+              "text": "tự nhận xét"
+            },
+            {
+              "id": "b1-9986621b5e",
+              "text": "tự kiểm tra"
+            }
+          ],
+          "correct_option_id": "b1-a37362600e"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-cd7532634c",
+              "text": "tự điều chỉnh"
+            },
+            {
+              "id": "b2-f645068876",
+              "text": "tự giới thiệu"
+            },
+            {
+              "id": "b2-ebd7e8f04d",
+              "text": "tự khẳng định"
+            },
+            {
+              "id": "b2-3983e52be0",
+              "text": "tự thể hiện"
+            }
+          ],
+          "correct_option_id": "b2-cd7532634c"
+        }
+      ],
+      "stem": "Mục tiêu hoạt động trải nghiệm cấp tiểu học hình thành cho học sinh thói quen tích cực trong cuộc sống hằng ngày, chăm chỉ lao động; thực hiện trách nhiệm của người học sinh ở nhà, ở trường và địa phương; biết {{b1}} và {{b2}} bản thân; hình thành những hành vi giao tiếp, ứng xử có văn hoá; có ý thức hợp tác nhóm và hình thành được năng lực giải quyết vấn đề.",
+      "explanation": {
+        "correct": "Trẻ tự xem xét việc mình làm rồi thay đổi khi cần. Tự xếp loại không diễn đạt đủ ý nghĩa của việc tự đánh giá.",
+        "distractors": {
+          "b1-30050308fe": "Ô 1 trong đoạn trích là “tự đánh giá”. Trẻ tự xem xét việc mình làm rồi thay đổi khi cần. Tự xếp loại không diễn đạt đủ ý nghĩa của việc tự đánh giá.",
+          "b1-9986621b5e": "Ô 1 trong đoạn trích là “tự đánh giá”. Trẻ tự xem xét việc mình làm rồi thay đổi khi cần. Tự xếp loại không diễn đạt đủ ý nghĩa của việc tự đánh giá.",
+          "b1-10ec0b7137": "Ô 1 trong đoạn trích là “tự đánh giá”. Trẻ tự xem xét việc mình làm rồi thay đổi khi cần. Tự xếp loại không diễn đạt đủ ý nghĩa của việc tự đánh giá.",
+          "b2-f645068876": "Ô 2 trong đoạn trích là “tự điều chỉnh”. Trẻ tự xem xét việc mình làm rồi thay đổi khi cần. Tự xếp loại không diễn đạt đủ ý nghĩa của việc tự đánh giá.",
+          "b2-3983e52be0": "Ô 2 trong đoạn trích là “tự điều chỉnh”. Trẻ tự xem xét việc mình làm rồi thay đổi khi cần. Tự xếp loại không diễn đạt đủ ý nghĩa của việc tự đánh giá.",
+          "b2-ebd7e8f04d": "Ô 2 trong đoạn trích là “tự điều chỉnh”. Trẻ tự xem xét việc mình làm rồi thay đổi khi cần. Tự xếp loại không diễn đạt đủ ý nghĩa của việc tự đánh giá."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q03",
+      "number": 3,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1091,
+          "end_line": 1091,
+          "quote": "Hoạt động hướng nghiệp: Hoạt động tìm hiểu về nghề nghiệp; Hoạt động rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp; Hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp."
+        }
+      ],
+      "learning_objective": "Gắn việc chọn hướng nghề với hoạt động tiếp theo",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để gắn việc chọn hướng nghề với hoạt động tiếp theo."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-7dd073a1a4",
+              "text": "kiến thức, thái độ"
+            },
+            {
+              "id": "b1-12524c5a6f",
+              "text": "thói quen, sở thích"
+            },
+            {
+              "id": "b1-e4b681ad44",
+              "text": "kĩ năng, hành vi"
+            },
+            {
+              "id": "b1-03aca56975",
+              "text": "phẩm chất, năng lực"
+            }
+          ],
+          "correct_option_id": "b1-03aca56975"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-e843cd1d69",
+              "text": "hồ sơ tuyển sinh"
+            },
+            {
+              "id": "b2-0ffe471f1b",
+              "text": "lịch trình tham quan"
+            },
+            {
+              "id": "b2-4cd63f7a28",
+              "text": "danh sách nguyện vọng"
+            },
+            {
+              "id": "b2-fd763cca3e",
+              "text": "kế hoạch học tập"
+            }
+          ],
+          "correct_option_id": "b2-fd763cca3e"
+        }
+      ],
+      "stem": "Hoạt động hướng nghiệp: Hoạt động tìm hiểu về nghề nghiệp; Hoạt động rèn luyện {{b1}} phù hợp với định hướng nghề nghiệp; Hoạt động lựa chọn hướng nghề nghiệp và lập {{b2}} theo định hướng nghề nghiệp.",
+      "explanation": {
+        "correct": "Mạch hướng nghiệp gắn việc rèn phẩm chất, năng lực với lựa chọn hướng nghề và lập kế hoạch học tập. Chọn cơ sở hay lập hồ sơ tuyển sinh là những việc hẹp hơn.",
+        "distractors": {
+          "b1-12524c5a6f": "Ô 1 trong đoạn trích là “phẩm chất, năng lực”. Mạch hướng nghiệp gắn việc rèn phẩm chất, năng lực với lựa chọn hướng nghề và lập kế hoạch học tập. Chọn cơ sở hay lập hồ sơ tuyển sinh là những việc hẹp hơn.",
+          "b1-7dd073a1a4": "Ô 1 trong đoạn trích là “phẩm chất, năng lực”. Mạch hướng nghiệp gắn việc rèn phẩm chất, năng lực với lựa chọn hướng nghề và lập kế hoạch học tập. Chọn cơ sở hay lập hồ sơ tuyển sinh là những việc hẹp hơn.",
+          "b1-e4b681ad44": "Ô 1 trong đoạn trích là “phẩm chất, năng lực”. Mạch hướng nghiệp gắn việc rèn phẩm chất, năng lực với lựa chọn hướng nghề và lập kế hoạch học tập. Chọn cơ sở hay lập hồ sơ tuyển sinh là những việc hẹp hơn.",
+          "b2-e843cd1d69": "Ô 2 trong đoạn trích là “kế hoạch học tập”. Mạch hướng nghiệp gắn việc rèn phẩm chất, năng lực với lựa chọn hướng nghề và lập kế hoạch học tập. Chọn cơ sở hay lập hồ sơ tuyển sinh là những việc hẹp hơn.",
+          "b2-4cd63f7a28": "Ô 2 trong đoạn trích là “kế hoạch học tập”. Mạch hướng nghiệp gắn việc rèn phẩm chất, năng lực với lựa chọn hướng nghề và lập kế hoạch học tập. Chọn cơ sở hay lập hồ sơ tuyển sinh là những việc hẹp hơn.",
+          "b2-0ffe471f1b": "Ô 2 trong đoạn trích là “kế hoạch học tập”. Mạch hướng nghiệp gắn việc rèn phẩm chất, năng lực với lựa chọn hướng nghề và lập kế hoạch học tập. Chọn cơ sở hay lập hồ sơ tuyển sinh là những việc hẹp hơn."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q04",
+      "number": 4,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1093,
+          "end_line": 1093,
+          "quote": "Các chủ đề mang tính chất mở với những nội dung hoạt động bắt buộc cho học sinh cả nước và phân hoá tuỳ nhu cầu, năng lực, sở trường của học sinh và điều kiện đáp ứng của cơ sở giáo dục."
+        }
+      ],
+      "learning_objective": "Ghi nhớ giới hạn của tính mở khi xây dựng chủ đề",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để ghi nhớ giới hạn của tính mở khi xây dựng chủ đề."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-6ae498d550",
+              "text": "tự chọn"
+            },
+            {
+              "id": "b1-1e449f5e50",
+              "text": "dự kiến"
+            },
+            {
+              "id": "b1-81fedc5a73",
+              "text": "bắt buộc"
+            },
+            {
+              "id": "b1-673e6c8129",
+              "text": "đề xuất"
+            }
+          ],
+          "correct_option_id": "b1-81fedc5a73"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-714e1389b4",
+              "text": "luân phiên"
+            },
+            {
+              "id": "b2-8bacf5bb80",
+              "text": "đồng bộ"
+            },
+            {
+              "id": "b2-9aa6652873",
+              "text": "phân hoá"
+            },
+            {
+              "id": "b2-8dd14813e4",
+              "text": "sắp xếp"
+            }
+          ],
+          "correct_option_id": "b2-9aa6652873"
+        }
+      ],
+      "stem": "Các chủ đề mang tính chất mở với những nội dung hoạt động {{b1}} cho học sinh cả nước và {{b2}} tuỳ nhu cầu, năng lực, sở trường của học sinh và điều kiện đáp ứng của cơ sở giáo dục.",
+      "explanation": {
+        "correct": "Chủ đề có phần chung cho cả nước và phần phân hoá theo người học cùng khả năng đáp ứng của cơ sở giáo dục.",
+        "distractors": {
+          "b1-6ae498d550": "Ô 1 trong đoạn trích là “bắt buộc”. Chủ đề có phần chung cho cả nước và phần phân hoá theo người học cùng khả năng đáp ứng của cơ sở giáo dục.",
+          "b1-673e6c8129": "Ô 1 trong đoạn trích là “bắt buộc”. Chủ đề có phần chung cho cả nước và phần phân hoá theo người học cùng khả năng đáp ứng của cơ sở giáo dục.",
+          "b1-1e449f5e50": "Ô 1 trong đoạn trích là “bắt buộc”. Chủ đề có phần chung cho cả nước và phần phân hoá theo người học cùng khả năng đáp ứng của cơ sở giáo dục.",
+          "b2-8bacf5bb80": "Ô 2 trong đoạn trích là “phân hoá”. Chủ đề có phần chung cho cả nước và phần phân hoá theo người học cùng khả năng đáp ứng của cơ sở giáo dục.",
+          "b2-714e1389b4": "Ô 2 trong đoạn trích là “phân hoá”. Chủ đề có phần chung cho cả nước và phần phân hoá theo người học cùng khả năng đáp ứng của cơ sở giáo dục.",
+          "b2-8dd14813e4": "Ô 2 trong đoạn trích là “phân hoá”. Chủ đề có phần chung cho cả nước và phần phân hoá theo người học cùng khả năng đáp ứng của cơ sở giáo dục."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q05",
+      "number": 5,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3. Phương thức tổ chức hoạt động trải nghiệm ở nhà trường phổ thông",
+          "start_line": 1100,
+          "end_line": 1100,
+          "quote": "Tạo điều kiện cho học sinh trải nghiệm, sáng tạo thông qua các hoạt động tìm tòi, vận dụng kiến thức và kinh nghiệm đã có vào đời sống, hình thành, phát triển kĩ năng giải quyết vấn đề và ra quyết định dựa trên những tri thức và ý tưởng mới thu được từ trải nghiệm."
+        }
+      ],
+      "learning_objective": "Nhận diện hai kĩ năng hình thành từ việc vận dụng kinh nghiệm",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để nhận diện hai kĩ năng hình thành từ việc vận dụng kinh nghiệm."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-1d56b302ce",
+              "text": "thu thập thông tin"
+            },
+            {
+              "id": "b1-fcd32bfb42",
+              "text": "giải quyết vấn đề"
+            },
+            {
+              "id": "b1-06c54b614d",
+              "text": "phân loại dữ liệu"
+            },
+            {
+              "id": "b1-88731d9dd2",
+              "text": "trình bày ý kiến"
+            }
+          ],
+          "correct_option_id": "b1-fcd32bfb42"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-2e1e636556",
+              "text": "ra quyết định"
+            },
+            {
+              "id": "b2-ee6e707d18",
+              "text": "ghi nhận xét"
+            },
+            {
+              "id": "b2-20dfccc19c",
+              "text": "đưa ví dụ"
+            },
+            {
+              "id": "b2-2f7f918bab",
+              "text": "lập báo cáo"
+            }
+          ],
+          "correct_option_id": "b2-2e1e636556"
+        }
+      ],
+      "stem": "Tạo điều kiện cho học sinh trải nghiệm, sáng tạo thông qua các hoạt động tìm tòi, vận dụng kiến thức và kinh nghiệm đã có vào đời sống, hình thành, phát triển kĩ năng {{b1}} và {{b2}} dựa trên những tri thức và ý tưởng mới thu được từ trải nghiệm.",
+      "explanation": {
+        "correct": "Điểm nhấn là dùng tri thức và ý tưởng mới để giải quyết vấn đề, ra quyết định. Thu thập thông tin hay báo cáo có thể hỗ trợ quá trình đó.",
+        "distractors": {
+          "b1-88731d9dd2": "Ô 1 trong đoạn trích là “giải quyết vấn đề”. Điểm nhấn là dùng tri thức và ý tưởng mới để giải quyết vấn đề, ra quyết định. Thu thập thông tin hay báo cáo có thể hỗ trợ quá trình đó.",
+          "b1-06c54b614d": "Ô 1 trong đoạn trích là “giải quyết vấn đề”. Điểm nhấn là dùng tri thức và ý tưởng mới để giải quyết vấn đề, ra quyết định. Thu thập thông tin hay báo cáo có thể hỗ trợ quá trình đó.",
+          "b1-1d56b302ce": "Ô 1 trong đoạn trích là “giải quyết vấn đề”. Điểm nhấn là dùng tri thức và ý tưởng mới để giải quyết vấn đề, ra quyết định. Thu thập thông tin hay báo cáo có thể hỗ trợ quá trình đó.",
+          "b2-20dfccc19c": "Ô 2 trong đoạn trích là “ra quyết định”. Điểm nhấn là dùng tri thức và ý tưởng mới để giải quyết vấn đề, ra quyết định. Thu thập thông tin hay báo cáo có thể hỗ trợ quá trình đó.",
+          "b2-ee6e707d18": "Ô 2 trong đoạn trích là “ra quyết định”. Điểm nhấn là dùng tri thức và ý tưởng mới để giải quyết vấn đề, ra quyết định. Thu thập thông tin hay báo cáo có thể hỗ trợ quá trình đó.",
+          "b2-2f7f918bab": "Ô 2 trong đoạn trích là “ra quyết định”. Điểm nhấn là dùng tri thức và ý tưởng mới để giải quyết vấn đề, ra quyết định. Thu thập thông tin hay báo cáo có thể hỗ trợ quá trình đó."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q06",
+      "number": 6,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1127,
+          "end_line": 1127,
+          "quote": "Giáo viên cử người điều khiển thảo luận, cần chú trọng đến những người có khả năng ứng xử tốt."
+        }
+      ],
+      "learning_objective": "Nhớ tiêu chí chọn người điều khiển hội thảo",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Có thể dựa vào một dấu hiệu để nhớ tiêu chí chọn người điều khiển hội thảo."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-3a39017bd5",
+              "text": "diễn đạt"
+            },
+            {
+              "id": "b1-506b644b38",
+              "text": "tổng hợp"
+            },
+            {
+              "id": "b1-f1df67a242",
+              "text": "ghi chép"
+            },
+            {
+              "id": "b1-18cb1a476a",
+              "text": "ứng xử"
+            }
+          ],
+          "correct_option_id": "b1-18cb1a476a"
+        }
+      ],
+      "stem": "Giáo viên cử người điều khiển thảo luận, cần chú trọng đến những người có khả năng {{b1}} tốt.",
+      "explanation": {
+        "correct": "Người điều khiển cần biết ứng xử trước ý kiến và diễn biến bất ngờ trong thảo luận. Ghi chép hay tổng hợp mới đáp ứng một phần công việc.",
+        "distractors": {
+          "b1-f1df67a242": "Ô 1 trong đoạn trích là “ứng xử”. Người điều khiển cần biết ứng xử trước ý kiến và diễn biến bất ngờ trong thảo luận. Ghi chép hay tổng hợp mới đáp ứng một phần công việc.",
+          "b1-3a39017bd5": "Ô 1 trong đoạn trích là “ứng xử”. Người điều khiển cần biết ứng xử trước ý kiến và diễn biến bất ngờ trong thảo luận. Ghi chép hay tổng hợp mới đáp ứng một phần công việc.",
+          "b1-506b644b38": "Ô 1 trong đoạn trích là “ứng xử”. Người điều khiển cần biết ứng xử trước ý kiến và diễn biến bất ngờ trong thảo luận. Ghi chép hay tổng hợp mới đáp ứng một phần công việc."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q07",
+      "number": 7,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1136,
+          "end_line": 1136,
+          "quote": "Người điều khiển tổng kết những kết quả; mời giáo viên nhận xét, đánh giá và định hướng cho các hoạt động sắp tới."
+        }
+      ],
+      "learning_objective": "Phân biệt phần việc của người điều khiển với giáo viên",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt phần việc của người điều khiển với giáo viên."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-1b0b437726",
+              "text": "dự kiến"
+            },
+            {
+              "id": "b1-3422783dcf",
+              "text": "ghi chép"
+            },
+            {
+              "id": "b1-9ea134e1ea",
+              "text": "tổng kết"
+            },
+            {
+              "id": "b1-ba56637af4",
+              "text": "báo cáo"
+            }
+          ],
+          "correct_option_id": "b1-9ea134e1ea"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-f9b9b68629",
+              "text": "phân công"
+            },
+            {
+              "id": "b2-b440be188c",
+              "text": "chuẩn bị"
+            },
+            {
+              "id": "b2-3189b28c26",
+              "text": "điều hành"
+            },
+            {
+              "id": "b2-546c02d7c2",
+              "text": "định hướng"
+            }
+          ],
+          "correct_option_id": "b2-546c02d7c2"
+        }
+      ],
+      "stem": "Người điều khiển {{b1}} những kết quả; mời giáo viên nhận xét, đánh giá và {{b2}} cho các hoạt động sắp tới.",
+      "explanation": {
+        "correct": "Người điều khiển tổng kết, sau đó mời giáo viên nhận xét và định hướng hoạt động tiếp theo. Định hướng khác với trực tiếp phân công.",
+        "distractors": {
+          "b1-ba56637af4": "Ô 1 trong đoạn trích là “tổng kết”. Người điều khiển tổng kết, sau đó mời giáo viên nhận xét và định hướng hoạt động tiếp theo. Định hướng khác với trực tiếp phân công.",
+          "b1-1b0b437726": "Ô 1 trong đoạn trích là “tổng kết”. Người điều khiển tổng kết, sau đó mời giáo viên nhận xét và định hướng hoạt động tiếp theo. Định hướng khác với trực tiếp phân công.",
+          "b1-3422783dcf": "Ô 1 trong đoạn trích là “tổng kết”. Người điều khiển tổng kết, sau đó mời giáo viên nhận xét và định hướng hoạt động tiếp theo. Định hướng khác với trực tiếp phân công.",
+          "b2-f9b9b68629": "Ô 2 trong đoạn trích là “định hướng”. Người điều khiển tổng kết, sau đó mời giáo viên nhận xét và định hướng hoạt động tiếp theo. Định hướng khác với trực tiếp phân công.",
+          "b2-b440be188c": "Ô 2 trong đoạn trích là “định hướng”. Người điều khiển tổng kết, sau đó mời giáo viên nhận xét và định hướng hoạt động tiếp theo. Định hướng khác với trực tiếp phân công.",
+          "b2-3189b28c26": "Ô 2 trong đoạn trích là “định hướng”. Người điều khiển tổng kết, sau đó mời giáo viên nhận xét và định hướng hoạt động tiếp theo. Định hướng khác với trực tiếp phân công."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q08",
+      "number": 8,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1175,
+          "end_line": 1175,
+          "quote": "Biên bản ghi chép lại toàn bộ hoạt động diễn ra trong diễn đàn, bao gồm: thời gian, địa điểm, nội dung báo cáo tham luận, ý kiến đóng góp của học sinh và giải đáp của ban tổ chức diễn đàn."
+        }
+      ],
+      "learning_objective": "Xác định hai phía được ghi nhận trong biên bản diễn đàn",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định hai phía được ghi nhận trong biên bản diễn đàn."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-825c933bd4",
+              "text": "học sinh"
+            },
+            {
+              "id": "b1-35e5592d53",
+              "text": "khách mời"
+            },
+            {
+              "id": "b1-b3d866c063",
+              "text": "diễn giả"
+            },
+            {
+              "id": "b1-5f65f35d7b",
+              "text": "giáo viên"
+            }
+          ],
+          "correct_option_id": "b1-825c933bd4"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-7788159d98",
+              "text": "nhóm thư kí"
+            },
+            {
+              "id": "b2-b1601e1049",
+              "text": "ban tổ chức"
+            },
+            {
+              "id": "b2-240694553b",
+              "text": "đội hậu cần"
+            },
+            {
+              "id": "b2-4c28fa4d87",
+              "text": "tổ chuyên môn"
+            }
+          ],
+          "correct_option_id": "b2-b1601e1049"
+        }
+      ],
+      "stem": "Biên bản ghi chép lại toàn bộ hoạt động diễn ra trong diễn đàn, bao gồm: thời gian, địa điểm, nội dung báo cáo tham luận, ý kiến đóng góp của {{b1}} và giải đáp của {{b2}} diễn đàn.",
+      "explanation": {
+        "correct": "Biên bản cần lưu tiếng nói của học sinh và phần giải đáp từ ban tổ chức. Chỉ ghi nội dung tham luận sẽ bỏ sót phần tương tác.",
+        "distractors": {
+          "b1-b3d866c063": "Ô 1 trong đoạn trích là “học sinh”. Biên bản cần lưu tiếng nói của học sinh và phần giải đáp từ ban tổ chức. Chỉ ghi nội dung tham luận sẽ bỏ sót phần tương tác.",
+          "b1-35e5592d53": "Ô 1 trong đoạn trích là “học sinh”. Biên bản cần lưu tiếng nói của học sinh và phần giải đáp từ ban tổ chức. Chỉ ghi nội dung tham luận sẽ bỏ sót phần tương tác.",
+          "b1-5f65f35d7b": "Ô 1 trong đoạn trích là “học sinh”. Biên bản cần lưu tiếng nói của học sinh và phần giải đáp từ ban tổ chức. Chỉ ghi nội dung tham luận sẽ bỏ sót phần tương tác.",
+          "b2-7788159d98": "Ô 2 trong đoạn trích là “ban tổ chức”. Biên bản cần lưu tiếng nói của học sinh và phần giải đáp từ ban tổ chức. Chỉ ghi nội dung tham luận sẽ bỏ sót phần tương tác.",
+          "b2-4c28fa4d87": "Ô 2 trong đoạn trích là “ban tổ chức”. Biên bản cần lưu tiếng nói của học sinh và phần giải đáp từ ban tổ chức. Chỉ ghi nội dung tham luận sẽ bỏ sót phần tương tác.",
+          "b2-240694553b": "Ô 2 trong đoạn trích là “ban tổ chức”. Biên bản cần lưu tiếng nói của học sinh và phần giải đáp từ ban tổ chức. Chỉ ghi nội dung tham luận sẽ bỏ sót phần tương tác."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q09",
+      "number": 9,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1203,
+          "end_line": 1203,
+          "quote": "Đánh giá kết quả trò chơi: Giáo viên công bố kết quả cuộc chơi khách quan, công bằng, chính xác giúp học sinh nhận thức được ưu điểm và tồn tại để cố gắng ở những trò chơi tiếp theo."
+        }
+      ],
+      "learning_objective": "Xác định giá trị giáo dục của việc công bố kết quả trò chơi",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định giá trị giáo dục của việc công bố kết quả trò chơi."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-e732b8d6c6",
+              "text": "điểm số"
+            },
+            {
+              "id": "b1-ebe74b4a0c",
+              "text": "thứ hạng"
+            },
+            {
+              "id": "b1-6087a89eec",
+              "text": "ưu điểm"
+            },
+            {
+              "id": "b1-892f0e3a31",
+              "text": "luật chơi"
+            }
+          ],
+          "correct_option_id": "b1-6087a89eec"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-6b40abe471",
+              "text": "kỉ lục"
+            },
+            {
+              "id": "b2-5a5e219942",
+              "text": "tồn tại"
+            },
+            {
+              "id": "b2-15dc060a2a",
+              "text": "lượt chơi"
+            },
+            {
+              "id": "b2-455328fa02",
+              "text": "phần quà"
+            }
+          ],
+          "correct_option_id": "b2-5a5e219942"
+        }
+      ],
+      "stem": "Đánh giá kết quả trò chơi: Giáo viên công bố kết quả cuộc chơi khách quan, công bằng, chính xác giúp học sinh nhận thức được {{b1}} và {{b2}} để cố gắng ở những trò chơi tiếp theo.",
+      "explanation": {
+        "correct": "Kết quả giúp người chơi biết điều đã làm tốt và điều cần khắc phục ở lượt sau. Thứ hạng chỉ cho biết vị trí tương đối.",
+        "distractors": {
+          "b1-ebe74b4a0c": "Ô 1 trong đoạn trích là “ưu điểm”. Kết quả giúp người chơi biết điều đã làm tốt và điều cần khắc phục ở lượt sau. Thứ hạng chỉ cho biết vị trí tương đối.",
+          "b1-e732b8d6c6": "Ô 1 trong đoạn trích là “ưu điểm”. Kết quả giúp người chơi biết điều đã làm tốt và điều cần khắc phục ở lượt sau. Thứ hạng chỉ cho biết vị trí tương đối.",
+          "b1-892f0e3a31": "Ô 1 trong đoạn trích là “ưu điểm”. Kết quả giúp người chơi biết điều đã làm tốt và điều cần khắc phục ở lượt sau. Thứ hạng chỉ cho biết vị trí tương đối.",
+          "b2-6b40abe471": "Ô 2 trong đoạn trích là “tồn tại”. Kết quả giúp người chơi biết điều đã làm tốt và điều cần khắc phục ở lượt sau. Thứ hạng chỉ cho biết vị trí tương đối.",
+          "b2-455328fa02": "Ô 2 trong đoạn trích là “tồn tại”. Kết quả giúp người chơi biết điều đã làm tốt và điều cần khắc phục ở lượt sau. Thứ hạng chỉ cho biết vị trí tương đối.",
+          "b2-15dc060a2a": "Ô 2 trong đoạn trích là “tồn tại”. Kết quả giúp người chơi biết điều đã làm tốt và điều cần khắc phục ở lượt sau. Thứ hạng chỉ cho biết vị trí tương đối."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q10",
+      "number": 10,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1222,
+          "end_line": 1222,
+          "quote": "Tình huống của vở kịch có thể lấy từ nguồn các nghiên cứu, tình huống điển hình hoặc các tình huống thực tế."
+        }
+      ],
+      "learning_objective": "Nhận diện chất liệu xây dựng kịch bản",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Có thể dựa vào một dấu hiệu để nhận diện chất liệu xây dựng kịch bản."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-645437e2af",
+              "text": "biên bản đánh giá"
+            },
+            {
+              "id": "b1-a5d0eb329b",
+              "text": "tình huống điển hình"
+            },
+            {
+              "id": "b1-9de46b071d",
+              "text": "nhận xét tổng kết"
+            },
+            {
+              "id": "b1-efed9b189f",
+              "text": "kết quả biểu quyết"
+            }
+          ],
+          "correct_option_id": "b1-a5d0eb329b"
+        }
+      ],
+      "stem": "Tình huống của vở kịch có thể lấy từ nguồn các nghiên cứu, {{b1}} hoặc các tình huống thực tế.",
+      "explanation": {
+        "correct": "Nghiên cứu, trường hợp điển hình và thực tế đều có thể gợi tình huống kịch. Kết luận của một buổi diễn không thay cho tình huống cần giải quyết.",
+        "distractors": {
+          "b1-9de46b071d": "Ô 1 trong đoạn trích là “tình huống điển hình”. Nghiên cứu, trường hợp điển hình và thực tế đều có thể gợi tình huống kịch. Kết luận của một buổi diễn không thay cho tình huống cần giải quyết.",
+          "b1-645437e2af": "Ô 1 trong đoạn trích là “tình huống điển hình”. Nghiên cứu, trường hợp điển hình và thực tế đều có thể gợi tình huống kịch. Kết luận của một buổi diễn không thay cho tình huống cần giải quyết.",
+          "b1-efed9b189f": "Ô 1 trong đoạn trích là “tình huống điển hình”. Nghiên cứu, trường hợp điển hình và thực tế đều có thể gợi tình huống kịch. Kết luận của một buổi diễn không thay cho tình huống cần giải quyết."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q11",
+      "number": 11,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1228,
+          "end_line": 1228,
+          "quote": "Tổ chức cho các diễn viên được tập luyện cùng với nhau nhiều lần theo từng phân đoạn và toàn vở diễn, chú ý đến sự phối hợp, tương tác giữa các diễn viên và lưu ý các tình huống có thể xảy ra ngoài kịch bản."
+        }
+      ],
+      "learning_objective": "Dự phòng diễn biến khi tập sân khấu tương tác",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để dự phòng diễn biến khi tập sân khấu tương tác."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-72566c919f",
+              "text": "từng lời thoại"
+            },
+            {
+              "id": "b1-03d420c4eb",
+              "text": "từng đạo cụ"
+            },
+            {
+              "id": "b1-98de7c4ac3",
+              "text": "từng nhân vật"
+            },
+            {
+              "id": "b1-647d0bce9e",
+              "text": "từng phân đoạn"
+            }
+          ],
+          "correct_option_id": "b1-647d0bce9e"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-cfb83032ef",
+              "text": "ngoài kịch bản"
+            },
+            {
+              "id": "b2-f527febcfd",
+              "text": "trong phân đoạn"
+            },
+            {
+              "id": "b2-930c6f8c62",
+              "text": "trước giờ diễn"
+            },
+            {
+              "id": "b2-c917b24a14",
+              "text": "sau buổi diễn"
+            }
+          ],
+          "correct_option_id": "b2-cfb83032ef"
+        }
+      ],
+      "stem": "Tổ chức cho các diễn viên được tập luyện cùng với nhau nhiều lần theo {{b1}} và toàn vở diễn, chú ý đến sự phối hợp, tương tác giữa các diễn viên và lưu ý các tình huống có thể xảy ra {{b2}}.",
+      "explanation": {
+        "correct": "Tập cả phân đoạn lẫn toàn vở giúp phối hợp diễn xuất. Người diễn còn phải chuẩn bị cho những tình huống nảy sinh ngoài kịch bản.",
+        "distractors": {
+          "b1-98de7c4ac3": "Ô 1 trong đoạn trích là “từng phân đoạn”. Tập cả phân đoạn lẫn toàn vở giúp phối hợp diễn xuất. Người diễn còn phải chuẩn bị cho những tình huống nảy sinh ngoài kịch bản.",
+          "b1-72566c919f": "Ô 1 trong đoạn trích là “từng phân đoạn”. Tập cả phân đoạn lẫn toàn vở giúp phối hợp diễn xuất. Người diễn còn phải chuẩn bị cho những tình huống nảy sinh ngoài kịch bản.",
+          "b1-03d420c4eb": "Ô 1 trong đoạn trích là “từng phân đoạn”. Tập cả phân đoạn lẫn toàn vở giúp phối hợp diễn xuất. Người diễn còn phải chuẩn bị cho những tình huống nảy sinh ngoài kịch bản.",
+          "b2-f527febcfd": "Ô 2 trong đoạn trích là “ngoài kịch bản”. Tập cả phân đoạn lẫn toàn vở giúp phối hợp diễn xuất. Người diễn còn phải chuẩn bị cho những tình huống nảy sinh ngoài kịch bản.",
+          "b2-c917b24a14": "Ô 2 trong đoạn trích là “ngoài kịch bản”. Tập cả phân đoạn lẫn toàn vở giúp phối hợp diễn xuất. Người diễn còn phải chuẩn bị cho những tình huống nảy sinh ngoài kịch bản.",
+          "b2-930c6f8c62": "Ô 2 trong đoạn trích là “ngoài kịch bản”. Tập cả phân đoạn lẫn toàn vở giúp phối hợp diễn xuất. Người diễn còn phải chuẩn bị cho những tình huống nảy sinh ngoài kịch bản."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q12",
+      "number": 12,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.6.3. Lựa chọn hình thức, phương pháp, phương tiện tổ chức chủ đề",
+          "start_line": 1450,
+          "end_line": 1450,
+          "quote": "Có thể trong một hoạt động lựa chọn nhiều hình thức, phương pháp khác nhau được thực hiện đan xen hoặc trong đó có một hình thức, phương pháp là chủ đạo, các hình thức, phương pháp khác hỗ trợ."
+        }
+      ],
+      "learning_objective": "Nhận diện cách phối hợp phương pháp trong cùng hoạt động",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để nhận diện cách phối hợp phương pháp trong cùng hoạt động."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-e25f5f6361",
+              "text": "độc lập"
+            },
+            {
+              "id": "b1-58c5d11a92",
+              "text": "chủ đạo"
+            },
+            {
+              "id": "b1-806a15d529",
+              "text": "bắt buộc"
+            },
+            {
+              "id": "b1-6eb892f33a",
+              "text": "cố định"
+            }
+          ],
+          "correct_option_id": "b1-58c5d11a92"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-7339fe16a3",
+              "text": "hỗ trợ"
+            },
+            {
+              "id": "b2-a0151656b4",
+              "text": "đối lập"
+            },
+            {
+              "id": "b2-38b26b7e5d",
+              "text": "kế tiếp"
+            },
+            {
+              "id": "b2-8aee7265f0",
+              "text": "thay thế"
+            }
+          ],
+          "correct_option_id": "b2-7339fe16a3"
+        }
+      ],
+      "stem": "Có thể trong một hoạt động lựa chọn nhiều hình thức, phương pháp khác nhau được thực hiện đan xen hoặc trong đó có một hình thức, phương pháp là {{b1}}, các hình thức, phương pháp khác {{b2}}.",
+      "explanation": {
+        "correct": "Nhiều phương pháp có thể đan xen. Khi một phương pháp giữ vai trò chính, các phương pháp khác hỗ trợ để cùng đạt mục tiêu.",
+        "distractors": {
+          "b1-6eb892f33a": "Ô 1 trong đoạn trích là “chủ đạo”. Nhiều phương pháp có thể đan xen. Khi một phương pháp giữ vai trò chính, các phương pháp khác hỗ trợ để cùng đạt mục tiêu.",
+          "b1-806a15d529": "Ô 1 trong đoạn trích là “chủ đạo”. Nhiều phương pháp có thể đan xen. Khi một phương pháp giữ vai trò chính, các phương pháp khác hỗ trợ để cùng đạt mục tiêu.",
+          "b1-e25f5f6361": "Ô 1 trong đoạn trích là “chủ đạo”. Nhiều phương pháp có thể đan xen. Khi một phương pháp giữ vai trò chính, các phương pháp khác hỗ trợ để cùng đạt mục tiêu.",
+          "b2-38b26b7e5d": "Ô 2 trong đoạn trích là “hỗ trợ”. Nhiều phương pháp có thể đan xen. Khi một phương pháp giữ vai trò chính, các phương pháp khác hỗ trợ để cùng đạt mục tiêu.",
+          "b2-8aee7265f0": "Ô 2 trong đoạn trích là “hỗ trợ”. Nhiều phương pháp có thể đan xen. Khi một phương pháp giữ vai trò chính, các phương pháp khác hỗ trợ để cùng đạt mục tiêu.",
+          "b2-a0151656b4": "Ô 2 trong đoạn trích là “hỗ trợ”. Nhiều phương pháp có thể đan xen. Khi một phương pháp giữ vai trò chính, các phương pháp khác hỗ trợ để cùng đạt mục tiêu."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q13",
+      "number": 13,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.3. Hình thức cống hiến",
+          "start_line": 1317,
+          "end_line": 1317,
+          "quote": "Sau mỗi hoạt động, giáo viên tổ chức tổng kết để học sinh thấy được ý nghĩa của hoạt động công ích, từ đó kích thích sự chủ động, hứng thú của các em trong các hoạt động tương tự."
+        }
+      ],
+      "learning_objective": "Xác định ý nghĩa của tổng kết lao động công ích",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định ý nghĩa của tổng kết lao động công ích."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-ff2bbbfb7e",
+              "text": "tự tin"
+            },
+            {
+              "id": "b1-af9a309722",
+              "text": "gắn bó"
+            },
+            {
+              "id": "b1-f14ff595ae",
+              "text": "chủ động"
+            },
+            {
+              "id": "b1-208722f342",
+              "text": "kiên trì"
+            }
+          ],
+          "correct_option_id": "b1-f14ff595ae"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-9f0867573e",
+              "text": "hứng thú"
+            },
+            {
+              "id": "b2-f95ed85b2a",
+              "text": "sáng tạo"
+            },
+            {
+              "id": "b2-0e0251b5e9",
+              "text": "đoàn kết"
+            },
+            {
+              "id": "b2-2e58400b58",
+              "text": "kỉ luật"
+            }
+          ],
+          "correct_option_id": "b2-9f0867573e"
+        }
+      ],
+      "stem": "Sau mỗi hoạt động, giáo viên tổ chức tổng kết để học sinh thấy được ý nghĩa của hoạt động công ích, từ đó kích thích sự {{b1}}, {{b2}} của các em trong các hoạt động tương tự.",
+      "explanation": {
+        "correct": "Hiểu ý nghĩa việc đã làm giúp các em hứng thú và chủ động tham gia những đợt công ích sau. Tác dụng được nhấn mạnh nằm ở động lực tham gia.",
+        "distractors": {
+          "b1-ff2bbbfb7e": "Ô 1 trong đoạn trích là “chủ động”. Hiểu ý nghĩa việc đã làm giúp các em hứng thú và chủ động tham gia những đợt công ích sau. Tác dụng được nhấn mạnh nằm ở động lực tham gia.",
+          "b1-208722f342": "Ô 1 trong đoạn trích là “chủ động”. Hiểu ý nghĩa việc đã làm giúp các em hứng thú và chủ động tham gia những đợt công ích sau. Tác dụng được nhấn mạnh nằm ở động lực tham gia.",
+          "b1-af9a309722": "Ô 1 trong đoạn trích là “chủ động”. Hiểu ý nghĩa việc đã làm giúp các em hứng thú và chủ động tham gia những đợt công ích sau. Tác dụng được nhấn mạnh nằm ở động lực tham gia.",
+          "b2-2e58400b58": "Ô 2 trong đoạn trích là “hứng thú”. Hiểu ý nghĩa việc đã làm giúp các em hứng thú và chủ động tham gia những đợt công ích sau. Tác dụng được nhấn mạnh nằm ở động lực tham gia.",
+          "b2-f95ed85b2a": "Ô 2 trong đoạn trích là “hứng thú”. Hiểu ý nghĩa việc đã làm giúp các em hứng thú và chủ động tham gia những đợt công ích sau. Tác dụng được nhấn mạnh nằm ở động lực tham gia.",
+          "b2-0e0251b5e9": "Ô 2 trong đoạn trích là “hứng thú”. Hiểu ý nghĩa việc đã làm giúp các em hứng thú và chủ động tham gia những đợt công ích sau. Tác dụng được nhấn mạnh nằm ở động lực tham gia."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q14",
+      "number": 14,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.4. Hình thức nghiên cứu",
+          "start_line": 1332,
+          "end_line": 1332,
+          "quote": "Nội dung của đề cương nghiên cứu cần làm rõ các vấn đề: xác định mục tiêu; nội dung và nhiệm vụ; phương pháp và phương tiện; các đề mục nội dung và nguồn học liệu phục vụ cho nghiên cứu."
+        }
+      ],
+      "learning_objective": "Nhận diện thành phần của đề cương nghiên cứu",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để nhận diện thành phần của đề cương nghiên cứu."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-d6b690228e",
+              "text": "phương tiện"
+            },
+            {
+              "id": "b1-735c93fd8f",
+              "text": "nguồn lực"
+            },
+            {
+              "id": "b1-f0b729d656",
+              "text": "kinh phí"
+            },
+            {
+              "id": "b1-15491175d7",
+              "text": "thời lượng"
+            }
+          ],
+          "correct_option_id": "b1-d6b690228e"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-12fa828920",
+              "text": "tiến độ chung"
+            },
+            {
+              "id": "b2-f8966410a6",
+              "text": "nguồn học liệu"
+            },
+            {
+              "id": "b2-eb0fdbf3ad",
+              "text": "mức kinh phí"
+            },
+            {
+              "id": "b2-50a179d8b0",
+              "text": "lịch làm việc"
+            }
+          ],
+          "correct_option_id": "b2-f8966410a6"
+        }
+      ],
+      "stem": "Nội dung của đề cương nghiên cứu cần làm rõ các vấn đề: xác định mục tiêu; nội dung và nhiệm vụ; phương pháp và {{b1}}; các đề mục nội dung và {{b2}} phục vụ cho nghiên cứu.",
+      "explanation": {
+        "correct": "Đề cương làm rõ cách nghiên cứu, phương tiện và nguồn học liệu. Mốc thời gian, nguồn lực và sản phẩm từng giai đoạn thuộc bản kế hoạch.",
+        "distractors": {
+          "b1-735c93fd8f": "Ô 1 trong đoạn trích là “phương tiện”. Đề cương làm rõ cách nghiên cứu, phương tiện và nguồn học liệu. Mốc thời gian, nguồn lực và sản phẩm từng giai đoạn thuộc bản kế hoạch.",
+          "b1-15491175d7": "Ô 1 trong đoạn trích là “phương tiện”. Đề cương làm rõ cách nghiên cứu, phương tiện và nguồn học liệu. Mốc thời gian, nguồn lực và sản phẩm từng giai đoạn thuộc bản kế hoạch.",
+          "b1-f0b729d656": "Ô 1 trong đoạn trích là “phương tiện”. Đề cương làm rõ cách nghiên cứu, phương tiện và nguồn học liệu. Mốc thời gian, nguồn lực và sản phẩm từng giai đoạn thuộc bản kế hoạch.",
+          "b2-12fa828920": "Ô 2 trong đoạn trích là “nguồn học liệu”. Đề cương làm rõ cách nghiên cứu, phương tiện và nguồn học liệu. Mốc thời gian, nguồn lực và sản phẩm từng giai đoạn thuộc bản kế hoạch.",
+          "b2-50a179d8b0": "Ô 2 trong đoạn trích là “nguồn học liệu”. Đề cương làm rõ cách nghiên cứu, phương tiện và nguồn học liệu. Mốc thời gian, nguồn lực và sản phẩm từng giai đoạn thuộc bản kế hoạch.",
+          "b2-eb0fdbf3ad": "Ô 2 trong đoạn trích là “nguồn học liệu”. Đề cương làm rõ cách nghiên cứu, phương tiện và nguồn học liệu. Mốc thời gian, nguồn lực và sản phẩm từng giai đoạn thuộc bản kế hoạch."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q15",
+      "number": 15,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.4. Hình thức nghiên cứu",
+          "start_line": 1351,
+          "end_line": 1351,
+          "quote": "Đây là bước chuyển tải kết quả nghiên cứu bằng văn bản, bước viết báo cáo gồm: viết nháp; viết bản thảo; viết bản chính và viết tóm tắt kết quả nghiên cứu."
+        }
+      ],
+      "learning_objective": "Phân biệt các bản viết khi báo cáo nghiên cứu",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt các bản viết khi báo cáo nghiên cứu."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-0f6825fbf3",
+              "text": "lập thư mục"
+            },
+            {
+              "id": "b1-71ffe42277",
+              "text": "viết đề cương"
+            },
+            {
+              "id": "b1-c5bb7ccc0d",
+              "text": "viết bản thảo"
+            },
+            {
+              "id": "b1-6339fd12f9",
+              "text": "soát số liệu"
+            }
+          ],
+          "correct_option_id": "b1-c5bb7ccc0d"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-a71f93da68",
+              "text": "đăng toàn văn"
+            },
+            {
+              "id": "b2-97a849448b",
+              "text": "chấm điểm cho"
+            },
+            {
+              "id": "b2-f85d873668",
+              "text": "thảo luận về"
+            },
+            {
+              "id": "b2-90f50e45dd",
+              "text": "viết tóm tắt"
+            }
+          ],
+          "correct_option_id": "b2-90f50e45dd"
+        }
+      ],
+      "stem": "Đây là bước chuyển tải kết quả nghiên cứu bằng văn bản, bước viết báo cáo gồm: viết nháp; {{b1}}; viết bản chính và {{b2}} kết quả nghiên cứu.",
+      "explanation": {
+        "correct": "Từ bản nháp, nhóm viết bản thảo, bản chính rồi tóm tắt kết quả. Lập thư mục và lập đề cương diễn ra sớm hơn.",
+        "distractors": {
+          "b1-71ffe42277": "Ô 1 trong đoạn trích là “viết bản thảo”. Từ bản nháp, nhóm viết bản thảo, bản chính rồi tóm tắt kết quả. Lập thư mục và lập đề cương diễn ra sớm hơn.",
+          "b1-0f6825fbf3": "Ô 1 trong đoạn trích là “viết bản thảo”. Từ bản nháp, nhóm viết bản thảo, bản chính rồi tóm tắt kết quả. Lập thư mục và lập đề cương diễn ra sớm hơn.",
+          "b1-6339fd12f9": "Ô 1 trong đoạn trích là “viết bản thảo”. Từ bản nháp, nhóm viết bản thảo, bản chính rồi tóm tắt kết quả. Lập thư mục và lập đề cương diễn ra sớm hơn.",
+          "b2-a71f93da68": "Ô 2 trong đoạn trích là “viết tóm tắt”. Từ bản nháp, nhóm viết bản thảo, bản chính rồi tóm tắt kết quả. Lập thư mục và lập đề cương diễn ra sớm hơn.",
+          "b2-f85d873668": "Ô 2 trong đoạn trích là “viết tóm tắt”. Từ bản nháp, nhóm viết bản thảo, bản chính rồi tóm tắt kết quả. Lập thư mục và lập đề cương diễn ra sớm hơn.",
+          "b2-97a849448b": "Ô 2 trong đoạn trích là “viết tóm tắt”. Từ bản nháp, nhóm viết bản thảo, bản chính rồi tóm tắt kết quả. Lập thư mục và lập đề cương diễn ra sớm hơn."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q16",
+      "number": 16,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1390,
+          "end_line": 1390,
+          "quote": "Vì vậy, giáo viên chủ nhiệm cần căn cứ vào nội dung của chủ đề hoạt động trải nghiệm mà tuần hay tháng đó thực hiện để thiết kế tiết Sinh hoạt lớp nhằm đảm bảo sự mạch lạc và nhất quán về nội dung giáo dục."
+        }
+      ],
+      "learning_objective": "Xác định căn cứ thiết kế tiết sinh hoạt lớp",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định căn cứ thiết kế tiết sinh hoạt lớp."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-d0b4a2178e",
+              "text": "đa dạng"
+            },
+            {
+              "id": "b1-3dbfee79a6",
+              "text": "phong phú"
+            },
+            {
+              "id": "b1-3b81798391",
+              "text": "linh hoạt"
+            },
+            {
+              "id": "b1-b8bdc1a9db",
+              "text": "mạch lạc"
+            }
+          ],
+          "correct_option_id": "b1-b8bdc1a9db"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-af860a329b",
+              "text": "độc lập"
+            },
+            {
+              "id": "b2-527eb9685f",
+              "text": "tự chọn"
+            },
+            {
+              "id": "b2-170fc8192d",
+              "text": "nhất quán"
+            },
+            {
+              "id": "b2-e3431bdbb6",
+              "text": "chuyên sâu"
+            }
+          ],
+          "correct_option_id": "b2-170fc8192d"
+        }
+      ],
+      "stem": "Vì vậy, giáo viên chủ nhiệm cần căn cứ vào nội dung của chủ đề hoạt động trải nghiệm mà tuần hay tháng đó thực hiện để thiết kế tiết Sinh hoạt lớp nhằm đảm bảo sự {{b1}} và {{b2}} về nội dung giáo dục.",
+      "explanation": {
+        "correct": "Bám vào chủ đề tuần hoặc tháng giúp các nội dung nối tiếp nhau và cùng hướng. Đa dạng cách tổ chức không tự bảo đảm sự liên kết ấy.",
+        "distractors": {
+          "b1-3dbfee79a6": "Ô 1 trong đoạn trích là “mạch lạc”. Bám vào chủ đề tuần hoặc tháng giúp các nội dung nối tiếp nhau và cùng hướng. Đa dạng cách tổ chức không tự bảo đảm sự liên kết ấy.",
+          "b1-3b81798391": "Ô 1 trong đoạn trích là “mạch lạc”. Bám vào chủ đề tuần hoặc tháng giúp các nội dung nối tiếp nhau và cùng hướng. Đa dạng cách tổ chức không tự bảo đảm sự liên kết ấy.",
+          "b1-d0b4a2178e": "Ô 1 trong đoạn trích là “mạch lạc”. Bám vào chủ đề tuần hoặc tháng giúp các nội dung nối tiếp nhau và cùng hướng. Đa dạng cách tổ chức không tự bảo đảm sự liên kết ấy.",
+          "b2-af860a329b": "Ô 2 trong đoạn trích là “nhất quán”. Bám vào chủ đề tuần hoặc tháng giúp các nội dung nối tiếp nhau và cùng hướng. Đa dạng cách tổ chức không tự bảo đảm sự liên kết ấy.",
+          "b2-527eb9685f": "Ô 2 trong đoạn trích là “nhất quán”. Bám vào chủ đề tuần hoặc tháng giúp các nội dung nối tiếp nhau và cùng hướng. Đa dạng cách tổ chức không tự bảo đảm sự liên kết ấy.",
+          "b2-e3431bdbb6": "Ô 2 trong đoạn trích là “nhất quán”. Bám vào chủ đề tuần hoặc tháng giúp các nội dung nối tiếp nhau và cùng hướng. Đa dạng cách tổ chức không tự bảo đảm sự liên kết ấy."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q17",
+      "number": 17,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1401,
+          "end_line": 1401,
+          "quote": "Hoạt động câu lạc bộ thường là các hoạt động theo nhu cầu, sở thích, năng khiếu và hoạt động mang tính định hướng nghề nghiệp."
+        }
+      ],
+      "learning_objective": "Xác định căn cứ tổ chức câu lạc bộ",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định căn cứ tổ chức câu lạc bộ."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-e391fbcd69",
+              "text": "độ tuổi"
+            },
+            {
+              "id": "b1-9234d15cc0",
+              "text": "sở thích"
+            },
+            {
+              "id": "b1-80f81079b3",
+              "text": "thời hạn"
+            },
+            {
+              "id": "b1-0892f662b2",
+              "text": "địa bàn"
+            }
+          ],
+          "correct_option_id": "b1-9234d15cc0"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-2fb542057f",
+              "text": "thứ hạng"
+            },
+            {
+              "id": "b2-5255acfe8e",
+              "text": "chức danh"
+            },
+            {
+              "id": "b2-959ad2acd7",
+              "text": "năng khiếu"
+            },
+            {
+              "id": "b2-f197ef3122",
+              "text": "nhiệm vụ"
+            }
+          ],
+          "correct_option_id": "b2-959ad2acd7"
+        }
+      ],
+      "stem": "Hoạt động câu lạc bộ thường là các hoạt động theo nhu cầu, {{b1}}, {{b2}} và hoạt động mang tính định hướng nghề nghiệp.",
+      "explanation": {
+        "correct": "Nhu cầu, sở thích và năng khiếu giúp giải thích vì sao học sinh tìm đến câu lạc bộ. Thứ hạng và chức danh không diễn tả động lực đó.",
+        "distractors": {
+          "b1-e391fbcd69": "Ô 1 trong đoạn trích là “sở thích”. Nhu cầu, sở thích và năng khiếu giúp giải thích vì sao học sinh tìm đến câu lạc bộ. Thứ hạng và chức danh không diễn tả động lực đó.",
+          "b1-0892f662b2": "Ô 1 trong đoạn trích là “sở thích”. Nhu cầu, sở thích và năng khiếu giúp giải thích vì sao học sinh tìm đến câu lạc bộ. Thứ hạng và chức danh không diễn tả động lực đó.",
+          "b1-80f81079b3": "Ô 1 trong đoạn trích là “sở thích”. Nhu cầu, sở thích và năng khiếu giúp giải thích vì sao học sinh tìm đến câu lạc bộ. Thứ hạng và chức danh không diễn tả động lực đó.",
+          "b2-f197ef3122": "Ô 2 trong đoạn trích là “năng khiếu”. Nhu cầu, sở thích và năng khiếu giúp giải thích vì sao học sinh tìm đến câu lạc bộ. Thứ hạng và chức danh không diễn tả động lực đó.",
+          "b2-5255acfe8e": "Ô 2 trong đoạn trích là “năng khiếu”. Nhu cầu, sở thích và năng khiếu giúp giải thích vì sao học sinh tìm đến câu lạc bộ. Thứ hạng và chức danh không diễn tả động lực đó.",
+          "b2-2fb542057f": "Ô 2 trong đoạn trích là “năng khiếu”. Nhu cầu, sở thích và năng khiếu giúp giải thích vì sao học sinh tìm đến câu lạc bộ. Thứ hạng và chức danh không diễn tả động lực đó."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q18",
+      "number": 18,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1424,
+          "end_line": 1424,
+          "quote": "Học sinh phải được tham gia vào quá trình đánh giá bằng hồ sơ, thể hiện ở chỗ họ được tham gia lựa chọn một số sản phẩm, công việc đã tiến hành để đưa vào hồ sơ của họ. Họ được yêu cầu suy ngẫm và viết những cảm nghĩ ngắn về những thay đổi trong sản phẩm, công việc mới so với giai đoạn trước."
+        }
+      ],
+      "learning_objective": "Nắm nhiệm vụ suy ngẫm khi lập hồ sơ",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để nắm nhiệm vụ suy ngẫm khi lập hồ sơ."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-30360841a1",
+              "text": "các thứ hạng"
+            },
+            {
+              "id": "b1-29e54e5cec",
+              "text": "những nhận xét"
+            },
+            {
+              "id": "b1-d372bbc05e",
+              "text": "các điểm số"
+            },
+            {
+              "id": "b1-6885008c75",
+              "text": "những thay đổi"
+            }
+          ],
+          "correct_option_id": "b1-6885008c75"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-36768d9692",
+              "text": "bài mẫu chung"
+            },
+            {
+              "id": "b2-036341d9c5",
+              "text": "chỉ tiêu lớp"
+            },
+            {
+              "id": "b2-ecb1c45bfb",
+              "text": "nhóm bạn khác"
+            },
+            {
+              "id": "b2-68162d750a",
+              "text": "giai đoạn trước"
+            }
+          ],
+          "correct_option_id": "b2-68162d750a"
+        }
+      ],
+      "stem": "Học sinh phải được tham gia vào quá trình đánh giá bằng hồ sơ, thể hiện ở chỗ họ được tham gia lựa chọn một số sản phẩm, công việc đã tiến hành để đưa vào hồ sơ của họ. Họ được yêu cầu suy ngẫm và viết những cảm nghĩ ngắn về {{b1}} trong sản phẩm, công việc mới so với {{b2}}.",
+      "explanation": {
+        "correct": "Học sinh so sản phẩm mới với chính công việc trước đây của mình để nhận ra thay đổi. So với bạn chuyển sang một đối tượng khác.",
+        "distractors": {
+          "b1-30360841a1": "Ô 1 trong đoạn trích là “những thay đổi”. Học sinh so sản phẩm mới với chính công việc trước đây của mình để nhận ra thay đổi. So với bạn chuyển sang một đối tượng khác.",
+          "b1-29e54e5cec": "Ô 1 trong đoạn trích là “những thay đổi”. Học sinh so sản phẩm mới với chính công việc trước đây của mình để nhận ra thay đổi. So với bạn chuyển sang một đối tượng khác.",
+          "b1-d372bbc05e": "Ô 1 trong đoạn trích là “những thay đổi”. Học sinh so sản phẩm mới với chính công việc trước đây của mình để nhận ra thay đổi. So với bạn chuyển sang một đối tượng khác.",
+          "b2-ecb1c45bfb": "Ô 2 trong đoạn trích là “giai đoạn trước”. Học sinh so sản phẩm mới với chính công việc trước đây của mình để nhận ra thay đổi. So với bạn chuyển sang một đối tượng khác.",
+          "b2-36768d9692": "Ô 2 trong đoạn trích là “giai đoạn trước”. Học sinh so sản phẩm mới với chính công việc trước đây của mình để nhận ra thay đổi. So với bạn chuyển sang một đối tượng khác.",
+          "b2-036341d9c5": "Ô 2 trong đoạn trích là “giai đoạn trước”. Học sinh so sản phẩm mới với chính công việc trước đây của mình để nhận ra thay đổi. So với bạn chuyển sang một đối tượng khác."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q19",
+      "number": 19,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.5.1. Năng lực của đội ngũ cán bộ quản lí và giáo viên",
+          "start_line": 1431,
+          "end_line": 1431,
+          "quote": "Năng lực và cả tâm lí sẵn sàng của giáo viên quyết định sự thành bại của kết quả thực hiện kế hoạch giáo dục hoạt động trải nghiệm."
+        }
+      ],
+      "learning_objective": "Phân biệt điều kiện tâm lí với năng lực tổ chức",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Có thể dựa vào một dấu hiệu để phân biệt điều kiện tâm lí với năng lực tổ chức."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-6f7c5ddb81",
+              "text": "tâm lí sẵn sàng"
+            },
+            {
+              "id": "b1-d1a0c396fb",
+              "text": "kinh phí dự kiến"
+            },
+            {
+              "id": "b1-6bca83040d",
+              "text": "lịch trình công tác"
+            },
+            {
+              "id": "b1-d637a0997b",
+              "text": "thời gian chuẩn bị"
+            }
+          ],
+          "correct_option_id": "b1-6f7c5ddb81"
+        }
+      ],
+      "stem": "Năng lực và cả {{b1}} của giáo viên quyết định sự thành bại của kết quả thực hiện kế hoạch giáo dục hoạt động trải nghiệm.",
+      "explanation": {
+        "correct": "Giáo viên cần có năng lực thực hiện và sẵn sàng đảm nhận hoạt động. Lịch, thời gian và kinh phí thuộc điều kiện tổ chức.",
+        "distractors": {
+          "b1-d1a0c396fb": "Ô 1 trong đoạn trích là “tâm lí sẵn sàng”. Giáo viên cần có năng lực thực hiện và sẵn sàng đảm nhận hoạt động. Lịch, thời gian và kinh phí thuộc điều kiện tổ chức.",
+          "b1-6bca83040d": "Ô 1 trong đoạn trích là “tâm lí sẵn sàng”. Giáo viên cần có năng lực thực hiện và sẵn sàng đảm nhận hoạt động. Lịch, thời gian và kinh phí thuộc điều kiện tổ chức.",
+          "b1-d637a0997b": "Ô 1 trong đoạn trích là “tâm lí sẵn sàng”. Giáo viên cần có năng lực thực hiện và sẵn sàng đảm nhận hoạt động. Lịch, thời gian và kinh phí thuộc điều kiện tổ chức."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q20",
+      "number": 20,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1480,
+          "end_line": 1480,
+          "quote": "Hoạt động đánh giá và kết thúc chủ đề: Đánh giá học sinh đạt được mức độ nào so với yêu cầu cần đạt của chủ đề và từng hoạt động. Học sinh nhận ra những điểm yếu, điểm mạnh để có kế hoạch rèn luyện tiếp theo."
+        }
+      ],
+      "learning_objective": "Ghi nhớ mục đích của tự đánh giá cuối chủ đề",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để ghi nhớ mục đích của tự đánh giá cuối chủ đề."
+      },
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-3f11f544d5",
+              "text": "mong muốn"
+            },
+            {
+              "id": "b1-671e93554a",
+              "text": "điểm yếu"
+            },
+            {
+              "id": "b1-f9f49ca2e7",
+              "text": "sở thích"
+            },
+            {
+              "id": "b1-d2c9ddb6ea",
+              "text": "nhu cầu"
+            }
+          ],
+          "correct_option_id": "b1-671e93554a"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-a8a7135099",
+              "text": "điểm mạnh"
+            },
+            {
+              "id": "b2-5afdc987b2",
+              "text": "thói quen"
+            },
+            {
+              "id": "b2-636c3d4188",
+              "text": "nhận xét"
+            },
+            {
+              "id": "b2-46bca02706",
+              "text": "hứng thú"
+            }
+          ],
+          "correct_option_id": "b2-a8a7135099"
+        }
+      ],
+      "stem": "Hoạt động đánh giá và kết thúc chủ đề: Đánh giá học sinh đạt được mức độ nào so với yêu cầu cần đạt của chủ đề và từng hoạt động. Học sinh nhận ra những {{b1}}, {{b2}} để có kế hoạch rèn luyện tiếp theo.",
+      "explanation": {
+        "correct": "Khi thấy cả điểm mạnh lẫn điểm yếu, học sinh có căn cứ để chọn nội dung cần rèn tiếp. Sở thích mới cho thấy điều các em muốn làm.",
+        "distractors": {
+          "b1-f9f49ca2e7": "Ô 1 trong đoạn trích là “điểm yếu”. Khi thấy cả điểm mạnh lẫn điểm yếu, học sinh có căn cứ để chọn nội dung cần rèn tiếp. Sở thích mới cho thấy điều các em muốn làm.",
+          "b1-d2c9ddb6ea": "Ô 1 trong đoạn trích là “điểm yếu”. Khi thấy cả điểm mạnh lẫn điểm yếu, học sinh có căn cứ để chọn nội dung cần rèn tiếp. Sở thích mới cho thấy điều các em muốn làm.",
+          "b1-3f11f544d5": "Ô 1 trong đoạn trích là “điểm yếu”. Khi thấy cả điểm mạnh lẫn điểm yếu, học sinh có căn cứ để chọn nội dung cần rèn tiếp. Sở thích mới cho thấy điều các em muốn làm.",
+          "b2-46bca02706": "Ô 2 trong đoạn trích là “điểm mạnh”. Khi thấy cả điểm mạnh lẫn điểm yếu, học sinh có căn cứ để chọn nội dung cần rèn tiếp. Sở thích mới cho thấy điều các em muốn làm.",
+          "b2-5afdc987b2": "Ô 2 trong đoạn trích là “điểm mạnh”. Khi thấy cả điểm mạnh lẫn điểm yếu, học sinh có căn cứ để chọn nội dung cần rèn tiếp. Sở thích mới cho thấy điều các em muốn làm.",
+          "b2-636c3d4188": "Ô 2 trong đoạn trích là “điểm mạnh”. Khi thấy cả điểm mạnh lẫn điểm yếu, học sinh có căn cứ để chọn nội dung cần rèn tiếp. Sở thích mới cho thấy điều các em muốn làm."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q21",
+      "number": 21,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.1. Bản chất của hoạt động trải nghiệm ở nhà trường phổ thông",
+          "start_line": 1066,
+          "end_line": 1066,
+          "quote": "Hoạt động trải nghiệm là sự thay đổi tên, nhiệm vụ, chức năng và phương thức mới của hoạt động giáo dục ngoài giờ lên lớp trong chương trình hiện hành, thể hiện sự đổi mới căn bản trong mục đích giáo dục của nhà trường phổ thông là phát triển phẩm chất, năng lực học sinh, tạo sự hài hòa, cân đối giữa “dạy chữ” và “dạy người”."
+        },
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1376,
+          "end_line": 1376,
+          "quote": "Chương trình Hoạt động trải nghiệm được xây dựng trên nguyên tắc kế thừa, vì vậy, các loại hình hoạt động giáo dục như Sinh hoạt dưới cờ, Sinh hoạt lớp, Hoạt động giáo dục theo chủ đề, Hoạt động câu lạc bộ vẫn tiếp tục được sử dụng trong chương trình Hoạt động trải nghiệm 2018 nhưng được đổi mới trong nội dung và phương thức thực hiện."
+        }
+      ],
+      "learning_objective": "Phân biệt điều được kế thừa với điều được đổi mới",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để phân biệt điều được kế thừa với điều được đổi mới."
+      },
+      "stem": "Một trường vẫn tổ chức sinh hoạt dưới cờ khi chuyển sang Chương trình 2018. Nhận xét nào giải thích được cả tính kế thừa lẫn yêu cầu đổi mới?",
+      "options": [
+        {
+          "id": "o-1a5e0546d9",
+          "text": "Giữ nhiệm vụ, đổi tên gọi và số người dự"
+        },
+        {
+          "id": "o-3a1b3ce5be",
+          "text": "Giữ loại hình, đổi nội dung và cách thực hiện"
+        },
+        {
+          "id": "o-967afb1e67",
+          "text": "Giữ nội dung, thay tên gọi và người phụ trách"
+        },
+        {
+          "id": "o-a2a816c11a",
+          "text": "Giữ cách làm, đổi lịch học và nơi tổ chức"
+        }
+      ],
+      "correct_option_ids": [
+        "o-3a1b3ce5be"
+      ],
+      "explanation": {
+        "correct": "Sinh hoạt dưới cờ là loại hình được kế thừa. Chương trình đổi mới cả nội dung và phương thức, nên thay tên hay đổi lịch chưa đủ.",
+        "distractors": {
+          "o-967afb1e67": "Thay tên và người phụ trách chưa đổi nội dung giáo dục.",
+          "o-a2a816c11a": "Đổi lịch và địa điểm chỉ thay điều kiện tổ chức.",
+          "o-1a5e0546d9": "Tên gọi và số người tham dự chưa cho thấy đổi mới cách tiến hành."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q22",
+      "number": 22,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1472,
+          "end_line": 1472,
+          "quote": "Hoạt động khởi động, kết nối kinh nghiệm: Yêu cầu của hoạt động này là xác định mức độ nhận thức, kinh nghiệm đã có của học sinh liên quan đến chủ đề, từ đó tạo tình huống có vấn đề và dẫn dắt học sinh có nhu cầu, hứng thú giải quyết vấn đề. Tạo bầu không khí vui vẻ, thoải mái, gần gũi, cởi mở để học sinh sẵn sàng trải nghiệm."
+        },
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1474,
+          "end_line": 1474,
+          "quote": "Hoạt động khám phá, chiêm nghiệm: Học sinh huy động kinh nghiệm đã có, nhìn nhận, đánh giá lại những gì trải nghiệm để khám phá, phát hiện, phân tích, khái quát kinh nghiệm thành các giá trị mới làm thay đổi nhận thức và rút ra bài học về biểu hiện thái độ, hành vi ứng xử cũng như cách giải quyết vấn đề."
+        },
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1476,
+          "end_line": 1476,
+          "quote": "Hoạt động thực hành/luyện tập: Học sinh quan sát mẫu và thực hành luyện tập kĩ năng thông qua việc trải nghiệm trực tiếp (hoặc trên vật mẫu), điều chỉnh nhận thức, kĩ năng, thái độ dựa trên những hoạt động vừa khám phá, chiêm nghiệm."
+        },
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1478,
+          "end_line": 1478,
+          "quote": "Hoạt động vận dụng/mở rộng: Học sinh thực hành, vận dụng kiến thức, kĩ năng mới vào tình huống; bối cảnh/hoàn cảnh/điều kiện mới, học sinh phát huy sự sáng tạo trong tư duy, hành động, việc làm để vận dụng trong thực tiễn, cuộc sống và chuẩn bị ứng phó, giải quyết các tình huống đặt ra trong thực tiễn, cuộc sống."
+        }
+      ],
+      "learning_objective": "Phân biệt kết nối kinh nghiệm với chiêm nghiệm",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt kết nối kinh nghiệm với chiêm nghiệm."
+      },
+      "stem": "Mở đầu, giáo viên hỏi học sinh từng chia việc thế nào. Sau khi thử hai cách, các em phân tích vì sao một cách hiệu quả hơn và rút ra nguyên tắc. Việc phân tích và rút ra nguyên tắc thuộc hoạt động nào?",
+      "options": [
+        {
+          "id": "o-7e3a449d2a",
+          "text": "Khám phá và chiêm nghiệm"
+        },
+        {
+          "id": "o-4880553160",
+          "text": "Vận dụng và mở rộng"
+        },
+        {
+          "id": "o-d5161782cc",
+          "text": "Khởi động và kết nối"
+        },
+        {
+          "id": "o-1c4756ffcf",
+          "text": "Thực hành và luyện tập"
+        }
+      ],
+      "correct_option_ids": [
+        "o-7e3a449d2a"
+      ],
+      "explanation": {
+        "correct": "Nhắc lại việc cũ giúp kết nối kinh nghiệm. Phân tích hai lần thử để rút ra bài học là chiêm nghiệm. Chưa có yêu cầu tập theo mẫu hoặc dùng nguyên tắc ở bối cảnh mới.",
+        "distractors": {
+          "o-d5161782cc": "Gợi lại kinh nghiệm chia việc ở đầu giờ mới là bước kết nối.",
+          "o-1c4756ffcf": "Thử hai cách cung cấp trải nghiệm, câu hỏi nhấn vào việc nhìn lại sau khi thử.",
+          "o-4880553160": "Vận dụng đòi hỏi đem nguyên tắc đã rút ra dùng vào hoàn cảnh khác."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q23",
+      "number": 23,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.2.1. Mục tiêu hoạt động trải nghiệm",
+          "start_line": 1075,
+          "end_line": 1075,
+          "quote": "Mục tiêu hoạt động trải nghiệm cấp tiểu học hình thành cho học sinh thói quen tích cực trong cuộc sống hằng ngày, chăm chỉ lao động; thực hiện trách nhiệm của người học sinh ở nhà, ở trường và địa phương; biết tự đánh giá và tự điều chỉnh bản thân; hình thành những hành vi giao tiếp, ứng xử có văn hoá; có ý thức hợp tác nhóm và hình thành được năng lực giải quyết vấn đề."
+        },
+        {
+          "section": "5.2.1. Mục tiêu hoạt động trải nghiệm",
+          "start_line": 1077,
+          "end_line": 1077,
+          "quote": "Mục tiêu hoạt động trải nghiệm, hướng nghiệp cấp trung học cơ sở giúp học sinh củng cố thói quen tích cực, nền nếp trong học tập và sinh hoạt, hành vi giao tiếp ứng xử có văn hoá và tập trung hơn vào phát triển trách nhiệm cá nhân: trách nhiệm với bản thân, trách nhiệm với gia đình, cộng đồng; hình thành các giá trị của cá nhân theo chuẩn mực chung của xã hội; hình thành và phát triển năng lực giải quyết vấn đề trong cuộc sống; biết tổ chức công việc một cách khoa học; có hứng thú, hiểu biết về một số lĩnh vực nghề nghiệp, có ý thức rèn luyện những phẩm chất cần thiết của người lao động và lập được kế hoạch học tập, rèn luyện phù hợp với định hướng nghề nghiệp khi kết thúc giai đoạn giáo dục cơ bản."
+        },
+        {
+          "section": "5.2.1. Mục tiêu hoạt động trải nghiệm",
+          "start_line": 1079,
+          "end_line": 1079,
+          "quote": "Mục tiêu hoạt động trải nghiệm, hướng nghiệp cấp trung học phổ thông giúp học sinh phát triển các phẩm chất, năng lực đã được hình thành ở cấp tiểu học và cấp trung học cơ sở, học sinh có khả năng thích ứng với các điều kiện sống, học tập và làm việc khác nhau; thích ứng với những thay đổi của xã hội hiện đại; có khả năng tổ chức cuộc sống, công việc và quản lí bản thân; có khả năng phát triển hứng thú nghề nghiệp và ra quyết định lựa chọn được nghề nghiệp tương lai; xây dựng được kế hoạch rèn luyện đáp ứng yêu cầu nghề nghiệp và trở thành người công dân có ích."
+        }
+      ],
+      "learning_objective": "Nhận ra bước chuyển từ THCS lên THPT",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để nhận ra bước chuyển từ THCS lên THPT."
+      },
+      "stem": "Khi chuyển từ mục tiêu hướng nghiệp ở cuối THCS sang THPT, yêu cầu nào thể hiện rõ bước tiến về khả năng lựa chọn của học sinh?",
+      "options": [
+        {
+          "id": "o-9d207a46d9",
+          "text": "Tìm hiểu một số lĩnh vực nghề nghiệp"
+        },
+        {
+          "id": "o-90e6f2497d",
+          "text": "Nhận biết phẩm chất của người lao động"
+        },
+        {
+          "id": "o-1764e19003",
+          "text": "Bước đầu có hứng thú với nghề nghiệp"
+        },
+        {
+          "id": "o-8cb8f704a7",
+          "text": "Ra quyết định chọn nghề nghiệp tương lai"
+        }
+      ],
+      "correct_option_ids": [
+        "o-8cb8f704a7"
+      ],
+      "explanation": {
+        "correct": "Ở THCS học sinh có hứng thú, hiểu biết và định hướng rèn luyện. Đến THPT, yêu cầu đi xa hơn tới tự quyết định nghề nghiệp tương lai.",
+        "distractors": {
+          "o-9d207a46d9": "Tìm hiểu lĩnh vực nghề còn ở bước khám phá khả năng lựa chọn.",
+          "o-1764e19003": "Hứng thú ban đầu chưa phải quyết định lựa chọn.",
+          "o-90e6f2497d": "Nhận biết phẩm chất người lao động mới cung cấp thông tin về nghề."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q24",
+      "number": 24,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.2.1. Mục tiêu hoạt động trải nghiệm",
+          "start_line": 1073,
+          "end_line": 1073,
+          "quote": "Mục tiêu chung của hoạt động trải nghiệm giúp hình thành và phát triển ở học sinh các phẩm chất chủ yếu: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm; năng lực tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo; năng lực đặc thù gồm: năng lực thích ứng với cuộc sống, năng lực thiết kế và tổ chức hoạt động, năng lực định hướng nghề nghiệp."
+        },
+        {
+          "section": "5.2.1. Mục tiêu hoạt động trải nghiệm",
+          "start_line": 1079,
+          "end_line": 1079,
+          "quote": "Mục tiêu hoạt động trải nghiệm, hướng nghiệp cấp trung học phổ thông giúp học sinh phát triển các phẩm chất, năng lực đã được hình thành ở cấp tiểu học và cấp trung học cơ sở, học sinh có khả năng thích ứng với các điều kiện sống, học tập và làm việc khác nhau; thích ứng với những thay đổi của xã hội hiện đại; có khả năng tổ chức cuộc sống, công việc và quản lí bản thân; có khả năng phát triển hứng thú nghề nghiệp và ra quyết định lựa chọn được nghề nghiệp tương lai; xây dựng được kế hoạch rèn luyện đáp ứng yêu cầu nghề nghiệp và trở thành người công dân có ích."
+        }
+      ],
+      "learning_objective": "Phân biệt thích ứng với định hướng nghề nghiệp",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt thích ứng với định hướng nghề nghiệp."
+      },
+      "stem": "Một học sinh vừa chuyển trường. Việc nào bộc lộ trực tiếp năng lực thích ứng với cuộc sống trước thay đổi về điều kiện đi lại?",
+      "options": [
+        {
+          "id": "o-fed90b740c",
+          "text": "Tìm hiểu công việc của người lái xe buýt"
+        },
+        {
+          "id": "o-a3ba2f88af",
+          "text": "Tổ chức diễn đàn về giao thông học đường"
+        },
+        {
+          "id": "o-b302c0f29c",
+          "text": "Điều chỉnh giờ sinh hoạt theo lịch xe buýt"
+        },
+        {
+          "id": "o-92bca4dd01",
+          "text": "Lập dự án khảo sát nhu cầu đi xe"
+        }
+      ],
+      "correct_option_ids": [
+        "o-b302c0f29c"
+      ],
+      "explanation": {
+        "correct": "Đổi giờ sinh hoạt để phù hợp với lịch xe là điều chỉnh bản thân trước hoàn cảnh mới. Tìm hiểu nghề lái xe thuộc hướng nghiệp, hai việc còn lại nghiêng về thiết kế và tổ chức hoạt động.",
+        "distractors": {
+          "o-fed90b740c": "Đối tượng tìm hiểu ở đây là nghề lái xe.",
+          "o-92bca4dd01": "Lập dự án nghiêng về thiết kế hoạt động khảo sát.",
+          "o-a3ba2f88af": "Điều hành diễn đàn thể hiện năng lực tổ chức hoạt động."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q25",
+      "number": 25,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1085,
+          "end_line": 1085,
+          "quote": "Hoạt động hướng vào bản thân: Hoạt động khám phá bản thân; Hoạt động rèn luyện bản thân;"
+        },
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1087,
+          "end_line": 1087,
+          "quote": "Hoạt động hướng đến xã hội: Hoạt động chăm sóc gia đình; Hoạt động xây dựng nhà trường; Hoạt động xây dựng cộng đồng;"
+        },
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1089,
+          "end_line": 1089,
+          "quote": "Hoạt động hướng đến tự nhiên: Hoạt động tìm hiểu và bảo tồn cảnh quan thiên nhiên; Hoạt động tìm hiểu và bảo vệ môi trường;"
+        },
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1091,
+          "end_line": 1091,
+          "quote": "Hoạt động hướng nghiệp: Hoạt động tìm hiểu về nghề nghiệp; Hoạt động rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp; Hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp."
+        }
+      ],
+      "learning_objective": "Phân biệt mạch nội dung bằng mục đích của nhiệm vụ",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt mạch nội dung bằng mục đích của nhiệm vụ."
+      },
+      "stem": "Cùng làm việc ở vườn trường, nhóm nào thực hiện nhiệm vụ thuộc mạch hướng đến xã hội nếu xét đúng mục tiêu ghi trong kế hoạch?",
+      "options": [
+        {
+          "id": "o-2afd6f394c",
+          "text": "Theo dõi khả năng kiên trì của bản thân"
+        },
+        {
+          "id": "o-c7e687f2ed",
+          "text": "Khảo sát sâu bệnh để bảo vệ cây xanh"
+        },
+        {
+          "id": "o-6542024160",
+          "text": "Tìm hiểu yêu cầu của nghề chăm sóc cây"
+        },
+        {
+          "id": "o-da2ecbef11",
+          "text": "Tổ chức ngày kết nối các lớp trong trường"
+        }
+      ],
+      "correct_option_ids": [
+        "o-da2ecbef11"
+      ],
+      "explanation": {
+        "correct": "Kết nối các lớp góp phần xây dựng nhà trường. Bảo vệ cây, tìm hiểu nghề và tự rèn lần lượt hướng đến tự nhiên, nghề nghiệp và bản thân.",
+        "distractors": {
+          "o-c7e687f2ed": "Mục tiêu bảo vệ cây thuộc mạch hướng đến tự nhiên.",
+          "o-6542024160": "Tìm hiểu yêu cầu nghề thuộc mạch hướng nghiệp.",
+          "o-2afd6f394c": "Tự theo dõi tính kiên trì thuộc mạch hướng vào bản thân."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q26",
+      "number": 26,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1092,
+          "end_line": 1092,
+          "quote": "Ở cấp tiểu học, nội dung hoạt động trải nghiệm tập trung vào các mạch nội dung hướng vào bản thân, xã hội. Ở cấp trung học cơ sở, nội dung hoạt động trải nghiệm tập trung hơn vào các hoạt động xã hội, hoạt động hướng đến tự nhiên và hoạt động hướng nghiệp, đồng thời hoạt động hướng vào bản thân vẫn được tiếp tục triển khai để phát triển các phẩm chất và năng lực của học sinh. Ở cấp trung học phổ thông, nội dung hoạt động trải nghiệm tập trung hơn vào hoạt động giáo dục hướng nghiệp nhằm phát triển năng lực định hướng nghề nghiệp. Thông qua các hoạt động hướng nghiệp, học sinh được đánh giá và tự đánh giá về năng lực, sở trường, hứng thú liên quan đến nghề nghiệp, làm cơ sở để tự chọn cho mình ngành nghề phù hợp, rèn luyện phẩm chất và năng lực để thích ứng với nghề nghiệp tương lai."
+        }
+      ],
+      "learning_objective": "So sánh trọng tâm nội dung ở ba cấp học",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để so sánh trọng tâm nội dung ở ba cấp học."
+      },
+      "stem": "Một trường liên cấp định dừng các hoạt động khám phá bản thân ngay khi học sinh vào lớp 6. Nhận xét nào đúng với sự chuyển trọng tâm giữa các cấp?",
+      "options": [
+        {
+          "id": "o-0e7b2ff3d6",
+          "text": "THCS hoãn mạch này đến giai đoạn lựa chọn nghề nghiệp"
+        },
+        {
+          "id": "o-d94a8cdc24",
+          "text": "THCS tiếp tục mạch này và tăng hoạt động xã hội"
+        },
+        {
+          "id": "o-a6e6f95d6e",
+          "text": "THCS thay mạch này bằng hoạt động tìm hiểu tự nhiên"
+        },
+        {
+          "id": "o-0ef0ee7317",
+          "text": "THCS giữ nguyên trọng tâm của toàn bộ cấp tiểu học"
+        }
+      ],
+      "correct_option_ids": [
+        "o-d94a8cdc24"
+      ],
+      "explanation": {
+        "correct": "Lên THCS, hướng vào bản thân vẫn được triển khai. Sự chú trọng tăng lên ở các hoạt động xã hội, tự nhiên và hướng nghiệp không làm mất mạch cũ.",
+        "distractors": {
+          "o-a6e6f95d6e": "Tăng hoạt động hướng đến tự nhiên vẫn cho phép tiếp tục khám phá bản thân.",
+          "o-0e7b2ff3d6": "Hoạt động hướng vào bản thân tiếp tục ở THCS, không chờ đến lúc chọn nghề.",
+          "o-0ef0ee7317": "Trọng tâm thay đổi khi lên THCS dù vẫn kế thừa các mạch nội dung."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q27",
+      "number": 27,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1092,
+          "end_line": 1092,
+          "quote": "Thông qua các hoạt động hướng nghiệp, học sinh được đánh giá và tự đánh giá về năng lực, sở trường, hứng thú liên quan đến nghề nghiệp, làm cơ sở để tự chọn cho mình ngành nghề phù hợp, rèn luyện phẩm chất và năng lực để thích ứng với nghề nghiệp tương lai."
+        },
+        {
+          "section": "5.2.2. Nội dung hoạt động trải nghiệm",
+          "start_line": 1092,
+          "end_line": 1092,
+          "quote": "Ở cấp trung học phổ thông, nội dung hoạt động trải nghiệm tập trung hơn vào hoạt động giáo dục hướng nghiệp nhằm phát triển năng lực định hướng nghề nghiệp."
+        }
+      ],
+      "learning_objective": "Xác định căn cứ tự chọn ngành nghề ở THPT",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định căn cứ tự chọn ngành nghề ở THPT."
+      },
+      "stem": "Trước khi tự chọn ngành nghề, học sinh THPT cần đối chiếu nhận xét của người khác với tự đánh giá về những mặt nào của mình?",
+      "options": [
+        {
+          "id": "o-12fb86d713",
+          "text": "Năng lực, sở trường và hứng thú nghề nghiệp"
+        },
+        {
+          "id": "o-eecd194cb3",
+          "text": "Thành tích, thứ hạng và danh hiệu học tập"
+        },
+        {
+          "id": "o-c5a670b7e5",
+          "text": "Điểm số, hạnh kiểm và số buổi thực hành"
+        },
+        {
+          "id": "o-c5caa09f49",
+          "text": "Thói quen, lịch học và thời gian nghỉ ngơi"
+        }
+      ],
+      "correct_option_ids": [
+        "o-12fb86d713"
+      ],
+      "explanation": {
+        "correct": "Học sinh vừa được đánh giá vừa tự xem xét năng lực, sở trường và hứng thú liên quan đến nghề. Các số liệu học tập chỉ cung cấp một phần thông tin.",
+        "distractors": {
+          "o-eecd194cb3": "Thứ hạng và danh hiệu chưa cho biết hứng thú với nghề.",
+          "o-c5a670b7e5": "Điểm và số buổi thực hành chưa phản ánh đầy đủ sở trường.",
+          "o-c5caa09f49": "Lịch sinh hoạt không cho biết mức phù hợp giữa năng lực và nghề dự kiến."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q28",
+      "number": 28,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1145,
+          "end_line": 1145,
+          "quote": "Lựa chọn tên chủ đề cho diễn đàn, giao lưu: Tên chủ đề diễn đàn cần tạo được ấn tượng, thu hút học sinh, phản ánh đúng nội dung hoạt động trải nghiệm, đặc biệt, tên diễn đàn cần có tính mở hoặc nhận định chứa nhiều mâu thuẫn hoặc dạng câu hỏi nên hay không nên, đồng ý hay không đồng ý..."
+        },
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1168,
+          "end_line": 1168,
+          "quote": "Tiến hành trao đổi, tương tác, tranh luận theo các vấn đề đã nêu cụ thể liên quan đến chủ đề đã lựa chọn. Người điều khiển phải khéo léo dẫn dắt, điều khiển để những người tham gia trao đổi, thảo luận, nêu quan điểm cũng như các ý kiến thắc mắc. Ở bước này, cần khơi gợi sự mạnh dạn, tích cực của mọi người tham gia để thảo luận sôi nổi và có kết quả, cần kết hợp sự tự nguyện của mỗi học sinh và mời các đại biểu của các tổ, nhóm đã chuẩn bị. Khi gặp khó khăn, có thể có sự tham gia của các cố vấn hay giáo viên chủ nhiệm: gợi ý, nêu lên các vấn đề hay hướng dẫn để giúp học sinh thảo luận sôi nổi và đúng hướng."
+        }
+      ],
+      "learning_objective": "Chọn chủ đề khơi gợi tranh luận trên diễn đàn",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để chọn chủ đề khơi gợi tranh luận trên diễn đàn."
+      },
+      "stem": "Lớp muốn mở diễn đàn về sử dụng điện thoại trong giờ nghỉ. Tên nào đặt ra một lựa chọn để học sinh có thể bảo vệ những quan điểm khác nhau?",
+      "options": [
+        {
+          "id": "o-f76640a79d",
+          "text": "Điện thoại ra đời vào thời điểm nào?"
+        },
+        {
+          "id": "o-b7faa43597",
+          "text": "Giờ ra chơi có nên dùng điện thoại?"
+        },
+        {
+          "id": "o-877f8389b2",
+          "text": "Chế độ im lặng hoạt động thế nào?"
+        },
+        {
+          "id": "o-a197fb9b7f",
+          "text": "Trường quy định giờ nghỉ như thế nào?"
+        }
+      ],
+      "correct_option_ids": [
+        "o-b7faa43597"
+      ],
+      "explanation": {
+        "correct": "Câu hỏi có nên sử dụng điện thoại cho phép người tham gia lập luận theo nhiều hướng. Ba câu khác chủ yếu yêu cầu tra cứu thông tin.",
+        "distractors": {
+          "o-877f8389b2": "Đây là câu hỏi về chức năng thiết bị, có thể trả lời bằng mô tả kĩ thuật.",
+          "o-a197fb9b7f": "Tra nội quy là đủ để biết quy định hiện có.",
+          "o-f76640a79d": "Thời điểm ra đời là dữ kiện lịch sử có thể tra cứu."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q29",
+      "number": 29,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1133,
+          "end_line": 1133,
+          "quote": "Tiến hành thảo luận theo các vấn đề đã nêu: Người điều khiển khéo dẫn dắt, kêu gọi sự mạnh dạn, tích cực của mọi người tham gia để thảo luận sôi nổi và có kết quả. Kết hợp sự tự nguyện của mỗi học sinh và mời các đại biểu của các tổ, nhóm đã chuẩn bị. Xen kẽ một số tiết mục văn nghệ, tiểu phẩm, các đoạn phim, phóng sự... liên quan đến chủ đề để tạo không khí sôi nổi, vui nhộn và đỡ nhàm chán cho buổi thảo luận. Khi gặp khó khăn, có thể có sự tham gia của các cố vấn hay giáo viên chủ nhiệm: gợi ý, nêu lên các vấn đề hay hướng dẫn để giúp học sinh thảo luận sôi nổi và đúng hướng."
+        },
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1136,
+          "end_line": 1136,
+          "quote": "Người điều khiển tổng kết những kết quả; mời giáo viên nhận xét, đánh giá và định hướng cho các hoạt động sắp tới."
+        }
+      ],
+      "learning_objective": "Chọn mức hỗ trợ khi thảo luận hội thảo bị ngắt quãng",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để chọn mức hỗ trợ khi thảo luận hội thảo bị ngắt quãng."
+      },
+      "stem": "Giữa buổi hội thảo, sau hai tham luận, học sinh ngừng trao đổi vì chưa hiểu một khái niệm. Cố vấn nên làm gì để học sinh tiếp tục giữ vai trò thảo luận?",
+      "options": [
+        {
+          "id": "o-075a246d2d",
+          "text": "Thay người điều khiển trình bày hết chuyên đề"
+        },
+        {
+          "id": "o-b4f1c74ad3",
+          "text": "Đọc kết luận rồi yêu cầu các nhóm ghi"
+        },
+        {
+          "id": "o-f7ec7a7f15",
+          "text": "Chuyển sang tổng kết và giao bài về nhà"
+        },
+        {
+          "id": "o-2008d96d6e",
+          "text": "Gợi một ví dụ rồi mời nhóm lí giải"
+        }
+      ],
+      "correct_option_ids": [
+        "o-2008d96d6e"
+      ],
+      "explanation": {
+        "correct": "Khi gặp khó, học sinh cần gợi ý để tiếp tục tự thảo luận. Tổng kết ngay hoặc nói thay làm mất cơ hội đó.",
+        "distractors": {
+          "o-b4f1c74ad3": "Đọc kết luận thay học sinh làm mất lượt trao đổi của nhóm.",
+          "o-075a246d2d": "Cố vấn giảng toàn bộ chuyên đề sẽ thay cả người điều khiển lẫn người thảo luận.",
+          "o-f7ec7a7f15": "Chuyển sang tổng kết khi khái niệm chưa rõ làm gián đoạn thảo luận."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q30",
+      "number": 30,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1195,
+          "end_line": 1195,
+          "quote": "Quản trò giới thiệu trò chơi (luật chơi) phải ngắn gọn, hấp dẫn, dễ hiểu, dễ tiếp thu, dễ thực hiện, bao gồm các nội dung sau: thông báo tên trò chơi, chủ đề chơi; nêu mục đích và các yêu cầu của trò chơi; nói rõ cách chơi và luật chơi."
+        },
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1197,
+          "end_line": 1197,
+          "quote": "Tổ chức cho học sinh chơi nháp/chơi thử 1 – 2 lần."
+        },
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1199,
+          "end_line": 1199,
+          "quote": "Tổ chức cho học sinh chơi thật: Dùng khẩu lệnh bằng lời, còi, kẻng, chuông, trống để điều khiển cuộc chơi. Quản trò hay nhóm trọng tài cần quan sát, theo dõi kĩ, chính xác để đánh giá thắng thua và rút kinh nghiệm; động viên, cổ vũ cuộc chơi bằng reo, điệu hò, vỗ tay; kịp thời uốn nắn, rút kinh nghiệm những trường hợp phạm luật."
+        }
+      ],
+      "learning_objective": "Phân biệt điều hành lượt chơi với đánh giá cuối trò chơi",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt điều hành lượt chơi với đánh giá cuối trò chơi."
+      },
+      "stem": "Luật đã rõ sau lượt thử. Giữa lượt tính điểm, một bạn vô tình bỏ qua một thao tác bắt buộc. Cách điều hành nào sát yêu cầu của bước đang diễn ra?",
+      "options": [
+        {
+          "id": "o-9109393f8c",
+          "text": "Đổi luật ngay để công nhận lượt chơi"
+        },
+        {
+          "id": "o-ce7ed4ccef",
+          "text": "Giao đội bạn tự quyết định kết quả"
+        },
+        {
+          "id": "o-57319c3cb3",
+          "text": "Chờ trao giải mới phân tích lỗi chung"
+        },
+        {
+          "id": "o-440d267730",
+          "text": "Nhắc lỗi ngay và hướng dẫn làm đúng"
+        }
+      ],
+      "correct_option_ids": [
+        "o-440d267730"
+      ],
+      "explanation": {
+        "correct": "Trong lúc chơi thật, quản trò hoặc trọng tài theo dõi chính xác và kịp thời uốn nắn việc phạm luật. Đợi đến cuối khiến lỗi có thể tiếp diễn.",
+        "distractors": {
+          "o-57319c3cb3": "Chờ trao giải khiến học sinh có thể lặp lỗi trong lượt chơi.",
+          "o-9109393f8c": "Thay luật giữa lượt phá vỡ căn cứ tính điểm chung.",
+          "o-ce7ed4ccef": "Đội bạn không thay vai trò điều hành của quản trò hoặc trọng tài."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q31",
+      "number": 31,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1222,
+          "end_line": 1222,
+          "quote": "Khi lựa chọn diễn viên, phải đảm bảo diễn viên nhận thức được mục tiêu học tập, hướng phát triển của vở diễn và có khả năng diễn xuất tốt, lôi cuốn người tham gia."
+        },
+        {
+          "section": "5.3.1. Hình thức thể nghiệm, tương tác",
+          "start_line": 1230,
+          "end_line": 1230,
+          "quote": "Dự kiến tình huống tiếp theo sau khi tổ chức tương tác với khán giả."
+        }
+      ],
+      "learning_objective": "Chọn diễn viên phù hợp với sân khấu tương tác",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để chọn diễn viên phù hợp với sân khấu tương tác."
+      },
+      "stem": "Bốn bạn đều diễn xuất tốt. Nếu chỉ một bạn được chọn để xử lí phần diễn còn bỏ ngỏ, giáo viên nên ưu tiên thêm cặp điều kiện nào?",
+      "options": [
+        {
+          "id": "o-4e699fa114",
+          "text": "Nắm số lượng khán giả và kinh phí buổi biểu diễn"
+        },
+        {
+          "id": "o-1c1bfd0ff9",
+          "text": "Hiểu mục tiêu học tập và hướng phát triển vở diễn"
+        },
+        {
+          "id": "o-768d522b80",
+          "text": "Nhớ giờ tập từng buổi và vị trí đặt đạo cụ"
+        },
+        {
+          "id": "o-9632751025",
+          "text": "Thuộc thứ tự các cảnh và tên từng người tham gia"
+        }
+      ],
+      "correct_option_ids": [
+        "o-1c1bfd0ff9"
+      ],
+      "explanation": {
+        "correct": "Nắm mục tiêu và hướng phát triển giúp diễn viên xử lí tình huống phát sinh mà vẫn hướng tới điều cần học. Các thông tin hậu cần không bảo đảm điều này.",
+        "distractors": {
+          "o-768d522b80": "Lịch tập và đạo cụ thuộc điều kiện tổ chức.",
+          "o-4e699fa114": "Kinh phí và số khán giả không định hướng cách ứng biến của diễn viên.",
+          "o-9632751025": "Nhớ thứ tự các cảnh chưa đủ để diễn tiếp khi xuất hiện diễn biến mới."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q32",
+      "number": 32,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.6.1. Xác định chủ đề, mục tiêu, yêu cầu cần đạt của chủ đề",
+          "start_line": 1443,
+          "end_line": 1443,
+          "quote": "Việc đặt tên cho chủ đề hoạt động trải nghiệm cần phải đảm bảo các yêu cầu: rõ ràng, chính xác, ngắn gọn; phản ánh được mục tiêu chung và mạch nội dung của hoạt động trải nghiệm, tạo được ấn tượng ban đầu cho học sinh."
+        },
+        {
+          "section": "5.6.1. Xác định chủ đề, mục tiêu, yêu cầu cần đạt của chủ đề",
+          "start_line": 1444,
+          "end_line": 1444,
+          "quote": "Khi diễn đạt mục tiêu, yêu cầu cần đạt của chủ đề, cần đảm bảo: yêu cầu cần đạt là của học sinh; yêu cầu cần đạt cụ thể về phẩm chất, năng lực học sinh được hình thành qua chủ đề; yêu cầu cần đạt được xác định ngắn gọn, rõ ràng, khả thi, quan sát, đo lường, đánh giá được."
+        },
+        {
+          "section": "5.6.2. Thiết kế nội dung hoạt động của chủ đề",
+          "start_line": 1447,
+          "end_line": 1447,
+          "quote": "Khi thiết kế nội dung hoạt động chi tiết của chủ đề cần căn cứ vào các mục tiêu, yêu cầu cần đạt của chủ đề và phản ánh nội dung hoạt động trong chương trình Hoạt động trải nghiệm của lớp học sinh."
+        }
+      ],
+      "learning_objective": "Kiểm tra độ khớp giữa tên chủ đề và yêu cầu cần đạt",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để kiểm tra độ khớp giữa tên chủ đề và yêu cầu cần đạt."
+      },
+      "stem": "Lớp 7 chọn chủ đề “Giữ sạch dòng kênh quê em”. Yêu cầu nào vừa nêu việc học sinh làm được, vừa cho phép đánh giá trực tiếp khả năng đề xuất giải pháp bảo vệ dòng kênh?",
+      "options": [
+        {
+          "id": "o-8b1d660bcb",
+          "text": "Kể hai nguồn rác thường gặp ven kênh"
+        },
+        {
+          "id": "o-39a860726c",
+          "text": "Nêu hai hậu quả khi kênh ô nhiễm"
+        },
+        {
+          "id": "o-a32041f8ba",
+          "text": "Giới thiệu hai cảnh đẹp dọc dòng kênh"
+        },
+        {
+          "id": "o-a7dbf0b81a",
+          "text": "Nêu hai cách giảm rác dưới lòng kênh"
+        }
+      ],
+      "correct_option_ids": [
+        "o-a7dbf0b81a"
+      ],
+      "explanation": {
+        "correct": "Các lựa chọn đều có số lượng cụ thể, nhưng nhận diện nguyên nhân và hậu quả khác với đề xuất cách khắc phục. Kể cảnh đẹp lại chuyển trọng tâm sang giới thiệu cảnh quan.",
+        "distractors": {
+          "o-8b1d660bcb": "Kể nguồn rác là nhận diện nguyên nhân.",
+          "o-a32041f8ba": "Giới thiệu cảnh đẹp tập trung vào cảnh quan.",
+          "o-39a860726c": "Nêu hậu quả chỉ ra tác hại, chưa đề xuất cách giảm rác."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q33",
+      "number": 33,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.2. Hình thức khám phá",
+          "start_line": 1260,
+          "end_line": 1260,
+          "quote": "Tiền trạm: đến địa điểm tham quan nghiên cứu cụ thể về địa điểm và đối tượng tham quan; liên hệ với các đơn vị liên quan chuẩn bị phối hợp trong tổ chức tham quan."
+        },
+        {
+          "section": "5.3.2. Hình thức khám phá",
+          "start_line": 1262,
+          "end_line": 1262,
+          "quote": "Xây dựng kế hoạch hoạt động tham quan gồm lập kế hoạch và phê duyệt kế hoạch tham quan, chuẩn bị quyết định thành lập đoàn tham quan, các công văn liên hệ với các cơ sở tham quan, chuẩn bị tài chính, cơ sở vật chất, phương tiện,... Nội dung bản kế hoạch tham quan bao gồm mục đích, yêu cầu, đối tượng cần quan sát, tài liệu cần thu thập, cách tổ chức học sinh, tổ chức việc hướng dẫn tham quan, phương tiện đồ dùng cần thiết, phân phối thời gian..."
+        },
+        {
+          "section": "5.3.2. Hình thức khám phá",
+          "start_line": 1271,
+          "end_line": 1271,
+          "quote": "Trong tiến trình tham quan, yêu cầu và hướng dẫn học sinh quan sát những sự vật, hiện tượng đã quy định, ghi chép những nội dung và thu thập những hiện vật cần thiết... Yếu tố trung tâm của bất kì hoạt động tham quan nào cũng là việc tiến hành quan sát các đối tượng có liên quan đến đề tài tham quan. Do vậy, giáo viên cần chú ý hướng dẫn những quan sát của học sinh trong thời gian tham quan cho phù hợp với kế hoạch đã đề ra. Giáo viên có thể đặt những câu hỏi và những nhiệm vụ cụ thể giúp học sinh tập trung sự chú ý và tích cực suy nghĩ về những nội dung chủ yếu nhất có quan hệ trực tiếp tới đề tài tham quan. Yêu cầu học sinh thực hiện nghiêm túc nội quy, duy trì kỉ luật khi tham quan."
+        }
+      ],
+      "learning_objective": "Phân biệt tiền trạm với lập kế hoạch tham quan",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt tiền trạm với lập kế hoạch tham quan."
+      },
+      "stem": "Trước chuyến đi, giáo viên đến xưởng gốm xem vị trí lò nung và trao đổi với chủ xưởng về nơi học sinh có thể đứng quan sát. Việc này chủ yếu nhằm mục đích gì?",
+      "options": [
+        {
+          "id": "o-72becae9c8",
+          "text": "Khảo sát đối tượng và thống nhất phối hợp"
+        },
+        {
+          "id": "o-4033910889",
+          "text": "Kiểm tra tư liệu từng nhóm đã thu thập"
+        },
+        {
+          "id": "o-5dfeb154bc",
+          "text": "Hoàn tất thủ tục phê duyệt đoàn tham quan"
+        },
+        {
+          "id": "o-98f4bd58b0",
+          "text": "Hướng dẫn học sinh ghi chép hiện tượng thật"
+        }
+      ],
+      "correct_option_ids": [
+        "o-72becae9c8"
+      ],
+      "explanation": {
+        "correct": "Giáo viên đang tiền trạm để hiểu địa điểm và kết nối với cơ sở. Duyệt kế hoạch, hướng dẫn tại chỗ và chỉnh lí tư liệu là các việc khác.",
+        "distractors": {
+          "o-5dfeb154bc": "Đến xưởng khảo sát vị trí khác với xin phê duyệt kế hoạch.",
+          "o-98f4bd58b0": "Chưa có học sinh tham quan để hướng dẫn ghi chép.",
+          "o-4033910889": "Các nhóm chưa thực hiện chuyến đi để có tư liệu cần kiểm tra."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q34",
+      "number": 34,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.2. Hình thức khám phá",
+          "start_line": 1271,
+          "end_line": 1271,
+          "quote": "Trong tiến trình tham quan, yêu cầu và hướng dẫn học sinh quan sát những sự vật, hiện tượng đã quy định, ghi chép những nội dung và thu thập những hiện vật cần thiết... Yếu tố trung tâm của bất kì hoạt động tham quan nào cũng là việc tiến hành quan sát các đối tượng có liên quan đến đề tài tham quan. Do vậy, giáo viên cần chú ý hướng dẫn những quan sát của học sinh trong thời gian tham quan cho phù hợp với kế hoạch đã đề ra. Giáo viên có thể đặt những câu hỏi và những nhiệm vụ cụ thể giúp học sinh tập trung sự chú ý và tích cực suy nghĩ về những nội dung chủ yếu nhất có quan hệ trực tiếp tới đề tài tham quan. Yêu cầu học sinh thực hiện nghiêm túc nội quy, duy trì kỉ luật khi tham quan."
+        },
+        {
+          "section": "5.3.2. Hình thức khám phá",
+          "start_line": 1273,
+          "end_line": 1273,
+          "quote": "Điều chỉnh hoạt động tham quan: Trong quá trình tiến hành tham quan, thông thường có nhiều phát sinh so với kế hoạch, vì vậy, người tổ chức cần linh hoạt điều chỉnh hoạt động tùy theo điều kiện, hoàn cảnh thực tế."
+        }
+      ],
+      "learning_objective": "Giữ đúng trọng tâm khi chuyến tham quan phát sinh thay đổi",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để giữ đúng trọng tâm khi chuyến tham quan phát sinh thay đổi."
+      },
+      "stem": "Lớp cần quan sát cách thợ tạo dáng bình. Khu vực đã hẹn tạm đóng, nhưng ở gian bên một người thợ đang thực hiện đúng thao tác đó. Nên điều chỉnh thế nào?",
+      "options": [
+        {
+          "id": "o-ae0a208aae",
+          "text": "Chuyển cả lớp sang quầy trưng bày để đọc nhãn"
+        },
+        {
+          "id": "o-51d70d91b7",
+          "text": "Giữ địa điểm cũ và chuyển sang chụp sản phẩm"
+        },
+        {
+          "id": "o-b73fccbab8",
+          "text": "Dành thời gian còn lại để lớp viết cảm tưởng"
+        },
+        {
+          "id": "o-8517f6f04a",
+          "text": "Đổi sang gian bên và giữ nhiệm vụ quan sát"
+        }
+      ],
+      "correct_option_ids": [
+        "o-8517f6f04a"
+      ],
+      "explanation": {
+        "correct": "Đổi gian cho phép học sinh vẫn quan sát được thao tác cần tìm hiểu. Ảnh thành phẩm và nhãn hàng không thể hiện đầy đủ quá trình tạo dáng.",
+        "distractors": {
+          "o-51d70d91b7": "Ảnh sản phẩm chỉ cho thấy kết quả, thiếu thao tác tạo dáng.",
+          "o-ae0a208aae": "Nhãn trưng bày cung cấp thông tin gián tiếp về sản phẩm.",
+          "o-b73fccbab8": "Viết cảm tưởng ngay khiến lớp bỏ lỡ cơ hội quan sát thao tác."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q35",
+      "number": 35,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.3. Hình thức cống hiến",
+          "start_line": 1287,
+          "end_line": 1287,
+          "quote": "Bước 2: Lập kế hoạch: Xác định chủ đề và mục tiêu hoạt động tình nguyện; xác định nội dung hoạt động tình nguyện; lựa chọn thời gian và địa điểm; dự kiến các điều kiện tổ chức."
+        },
+        {
+          "section": "5.3.3. Hình thức cống hiến",
+          "start_line": 1289,
+          "end_line": 1289,
+          "quote": "Bước 3: Huy động các nguồn lực (cha mẹ học sinh, các cán bộ quản lí, giáo viên, các cá nhân và tổ chức xã hội khác)."
+        },
+        {
+          "section": "5.3.3. Hình thức cống hiến",
+          "start_line": 1291,
+          "end_line": 1291,
+          "quote": "Bước 4: Triển khai thực tế: Tổ chức triển khai thực hiện trong thực tế theo kế hoạch đã lập."
+        }
+      ],
+      "learning_objective": "Phân biệt dự kiến điều kiện và huy động nguồn lực",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt dự kiến điều kiện và huy động nguồn lực."
+      },
+      "stem": "Kế hoạch tình nguyện đã ghi cần 30 bộ sách. Việc nào trực tiếp thuộc bước huy động nguồn lực?",
+      "options": [
+        {
+          "id": "o-99df7dcc3d",
+          "text": "Học sinh trao sách đến từng người nhận"
+        },
+        {
+          "id": "o-a10f4c0b50",
+          "text": "Thư viện nhận lời hỗ trợ đủ sách"
+        },
+        {
+          "id": "o-c6f8914c33",
+          "text": "Nhóm chọn ngày chuyển sách đến trường bạn"
+        },
+        {
+          "id": "o-0ef4867b93",
+          "text": "Nhóm tính số sách cần cho mỗi em"
+        }
+      ],
+      "correct_option_ids": [
+        "o-a10f4c0b50"
+      ],
+      "explanation": {
+        "correct": "Cam kết của thư viện biến nhu cầu dự kiến thành nguồn hỗ trợ. Tính số lượng và chọn ngày thuộc kế hoạch, trao sách là triển khai.",
+        "distractors": {
+          "o-0ef4867b93": "Tính số sách là ước lượng nhu cầu.",
+          "o-c6f8914c33": "Chọn ngày chuyển sách là xác định tiến độ.",
+          "o-99df7dcc3d": "Trao sách là thực hiện hoạt động sau khi đã huy động được sách."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q36",
+      "number": 36,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.3. Hình thức cống hiến",
+          "start_line": 1307,
+          "end_line": 1307,
+          "quote": "Hoàn thiện về mặt hành chính, pháp lí để tổ chức thực hiện hoạt động công ích: xây dựng dự thảo kế hoạch, dự trù kinh phí, xin ý kiến lãnh đạo nhà trường, liên hệ lãnh đạo hay người phụ trách quản lí nơi tổ chức để phối hợp, đảm bảo điều kiện thuận lợi và an toàn nhất cho học sinh tham gia."
+        },
+        {
+          "section": "5.3.3. Hình thức cống hiến",
+          "start_line": 1309,
+          "end_line": 1309,
+          "quote": "Chuẩn bị dụng cụ, các phương tiện cần thiết cho quá trình lao động công ích: video tuyên truyền cho học sinh, găng tay, dụng cụ vệ sinh, tài liệu liên quan... để hoạt động lao động công ích không chỉ là lao động chân tay thông thường, mà qua đó, học sinh còn được và tự trang bị các kiến thức khoa học, thực tế liên quan đến nội dung công việc mà mình thực hiện (như phân loại rác thải, bảo vệ bản thân trong quá trình lao động, các biện pháp sơ cấp cứu, xử lí vết thương...)."
+        },
+        {
+          "section": "5.3.3. Hình thức cống hiến",
+          "start_line": 1311,
+          "end_line": 1311,
+          "quote": "Tổ chức cho học sinh đăng kí và hướng dẫn công tác tự chuẩn bị."
+        },
+        {
+          "section": "5.3.3. Hình thức cống hiến",
+          "start_line": 1314,
+          "end_line": 1314,
+          "quote": "Ở khâu này, giáo viên tổ chức và hướng dẫn học sinh thực hiện lao động theo kế hoạch đã ban hành: chia nhóm, hướng dẫn cụ thể về ý nghĩa, quy trình thực hiện, yêu cầu cần đạt. Trong suốt quá trình này, giáo viên cần theo sát học sinh, nhanh chóng giải đáp thắc mắc, hướng dẫn và điều chỉnh kịp thời để đảm bảo hiệu quả công việc, an toàn cho học sinh."
+        }
+      ],
+      "learning_objective": "Phân biệt chuẩn bị lao động công ích với hướng dẫn tại chỗ",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt chuẩn bị lao động công ích với hướng dẫn tại chỗ."
+      },
+      "stem": "Trong buổi chăm sóc vườn hoa công cộng, việc nào thuộc khâu tổ chức, hướng dẫn thực hiện thay vì khâu chuẩn bị?",
+      "options": [
+        {
+          "id": "o-d21e4be6cf",
+          "text": "Lập dự trù kinh phí mua dụng cụ"
+        },
+        {
+          "id": "o-e929ff4157",
+          "text": "Tập hợp danh sách học sinh đăng kí"
+        },
+        {
+          "id": "o-2c7578c2fd",
+          "text": "Điều chỉnh thao tác khi nhóm đang làm"
+        },
+        {
+          "id": "o-96ef4c2219",
+          "text": "Xin ý kiến lãnh đạo về kế hoạch"
+        }
+      ],
+      "correct_option_ids": [
+        "o-2c7578c2fd"
+      ],
+      "explanation": {
+        "correct": "Khi học sinh thực hiện công việc, giáo viên theo sát để điều chỉnh kịp thời. Dự trù, đăng kí và xin ý kiến diễn ra trước buổi lao động.",
+        "distractors": {
+          "o-d21e4be6cf": "Dự toán là chuẩn bị điều kiện vật chất.",
+          "o-e929ff4157": "Danh sách đăng kí dùng để xác định lực lượng trước buổi lao động.",
+          "o-96ef4c2219": "Xin ý kiến về kế hoạch diễn ra trước khi triển khai."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q37",
+      "number": 37,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.4. Hình thức nghiên cứu",
+          "start_line": 1340,
+          "end_line": 1340,
+          "quote": "Học sinh cần lập thư mục tài liệu liên quan đến đề tài, đọc tài liệu theo thư mục và từ nhiều nguồn, chọn lọc thông tin cần thiết, sắp xếp theo vấn đề, chủ đề, phân tích, tổng hợp, hệ thống hóa thông tin lí luận theo yêu cầu của đề tài."
+        },
+        {
+          "section": "5.3.4. Hình thức nghiên cứu",
+          "start_line": 1343,
+          "end_line": 1343,
+          "quote": "Thông qua sử dụng các phương pháp nghiên cứu như quan sát, phỏng vấn, khảo sát bằng phiếu,... học sinh tiến hành xử lí, sàng lọc số liệu thu nhận được sao cho khách quan và đáng tin cậy nhất để tiến hành phân tích thông tin thu nhận được từ thực tiễn."
+        },
+        {
+          "section": "5.3.4. Hình thức nghiên cứu",
+          "start_line": 1346,
+          "end_line": 1346,
+          "quote": "Căn cứ vào cơ sở lí luận và thực tiễn từ bước 4 và bước 5, học sinh đưa ra các giải pháp để tác động và cải tạo thực tiễn. Bước 6 này, học sinh đưa ra các tác động (hoặc can thiệp) vào thực tiễn; giám sát và thu thập số liệu trước và sau tác động, từ số liệu thu được, tiến hành phân tích kết quả từ dữ liệu."
+        }
+      ],
+      "learning_objective": "Đối chiếu trình tự xử lí hai loại thông tin nghiên cứu",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để đối chiếu trình tự xử lí hai loại thông tin nghiên cứu."
+      },
+      "stem": "Nhóm đã hệ thống hóa các nghiên cứu về thói quen đọc và vừa thu 120 phiếu khảo sát. Trước khi đề xuất giải pháp, nhóm cần hoàn tất việc gì với số phiếu đó?",
+      "options": [
+        {
+          "id": "o-00e8e9462f",
+          "text": "Lập thư mục các công trình có liên quan"
+        },
+        {
+          "id": "o-33f5024eea",
+          "text": "Chuẩn bị báo cáo nghiệm thu trước cả lớp"
+        },
+        {
+          "id": "o-a92f3cb006",
+          "text": "Sàng lọc và phân tích dữ liệu thực tế"
+        },
+        {
+          "id": "o-1e44d6bb83",
+          "text": "Viết tóm tắt kết quả sau khi can thiệp"
+        }
+      ],
+      "correct_option_ids": [
+        "o-a92f3cb006"
+      ],
+      "explanation": {
+        "correct": "Thông tin từ phiếu là dữ liệu thực tiễn cần xử lí. Thư mục thuộc phần lí luận, còn viết báo cáo và nghiệm thu đến sau khi có kết quả.",
+        "distractors": {
+          "o-00e8e9462f": "Thư mục phục vụ tìm hiểu cơ sở lí luận, không xử lí 120 phiếu.",
+          "o-1e44d6bb83": "Chưa có giải pháp được thực hiện nên chưa có kết quả can thiệp.",
+          "o-33f5024eea": "Nghiệm thu đến sau khi nghiên cứu đã có kết quả."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q38",
+      "number": 38,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.4. Hình thức nghiên cứu",
+          "start_line": 1353,
+          "end_line": 1354,
+          "quote": "Bước 8: Nghiệm thu và triển khai ứng dụng (nếu có)\nNghiệm thu hay còn gọi là bước công bố kết quả nghiên cứu, học sinh trình bày khái quát toàn bộ sự kiện, thành tựu và vấn đề liên quan tới vấn đề nghiên cứu, yêu cầu cần đạt ở bước này là học sinh trình bày và giải thích được các nội dung cơ bản trong tiến hành và các sản phẩm đã đạt được. Ở bước này cần thực hiện báo cáo kết quả nghiên cứu trước lớp, trao đổi, thảo luận, nhận xét, giáo viên tổng kết chung. Sau khi đã nghiệm thu sản phẩm, học sinh có thể tiến hành triển khai ứng dụng sản phẩm nghiên cứu của mình (nếu có) vào thực tiễn, tuy nhiên trong mức độ nghiên cứu của học sinh, khâu này được thực hiện một cách khá hạn chế."
+        }
+      ],
+      "learning_objective": "Phân biệt nghiệm thu với triển khai ứng dụng",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt nghiệm thu với triển khai ứng dụng."
+      },
+      "stem": "Một đề tài đã được học sinh trình bày, giải thích sản phẩm, thảo luận và được giáo viên tổng kết. Có thể nhận định gì nếu sản phẩm chưa được áp dụng ngoài lớp?",
+      "options": [
+        {
+          "id": "o-206453a89a",
+          "text": "Đã nghiệm thu, ứng dụng còn tùy điều kiện"
+        },
+        {
+          "id": "o-19e8bc6afc",
+          "text": "Chưa báo cáo vì chưa chuyển giao sản phẩm"
+        },
+        {
+          "id": "o-32d95318dd",
+          "text": "Chưa nghiệm thu vì chưa triển khai sản phẩm"
+        },
+        {
+          "id": "o-1386e99fd6",
+          "text": "Đã ứng dụng vì đã công bố kết quả"
+        }
+      ],
+      "correct_option_ids": [
+        "o-206453a89a"
+      ],
+      "explanation": {
+        "correct": "Nghiệm thu là công bố và trao đổi kết quả. Việc đưa vào thực tiễn có thể thực hiện sau đó nếu có điều kiện.",
+        "distractors": {
+          "o-32d95318dd": "Việc áp dụng ngoài lớp phụ thuộc điều kiện, không bắt buộc phải hoàn tất trước nghiệm thu.",
+          "o-1386e99fd6": "Công bố kết quả khác với đưa sản phẩm vào sử dụng.",
+          "o-19e8bc6afc": "Nhóm đã trình bày và thảo luận, dù chưa chuyển giao sản phẩm."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q39",
+      "number": 39,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.5.2. Cơ sở vật chất, thiết bị, phương tiện giáo dục",
+          "start_line": 1435,
+          "end_line": 1435,
+          "quote": "Nguồn lực tài chính và cơ sở vật chất là điều kiện quan trọng cơ bản để triển khai thực hiện kế hoạch giáo dục hoạt động trải nghiệm. Cần phân tích tình hình nguồn lực của nhà trường, địa phương để thiết kế hoạt động trải nghiệm sao cho phù hợp với thực tế và có tính khả thi. Bên cạnh đó, phối hợp các lực lượng giáo dục và tham mưu đối với lãnh đạo nhà trường, chính quyền địa phương để tìm kiếm sự đầu tư, hỗ trợ thực hiện các loại kế hoạch giáo dục hoạt động trải nghiệm của nhà trường."
+        },
+        {
+          "section": "5.5.3. Sự đồng thuận từ các lực lượng xã hội",
+          "start_line": 1438,
+          "end_line": 1438,
+          "quote": "Để thực hiện chương trình Hoạt động trải nghiệm, các trường phổ thông cần sự đồng thuận từ các lực lượng xã hội, trách nhiệm gia đình, của mỗi tổ chức, cá nhân trong xã hội đóng góp vào tổ chức hoạt động trải nghiệm. Cấp uỷ Đảng, chính quyền địa phương có trách nhiệm lãnh đạo, chỉ đạo, bảo đảm điều kiện thực hiện chương trình Hoạt động trải nghiệm. Nhà trường chủ động tham mưu với cấp uỷ Đảng, chính quyền và phối hợp với các cá nhân, tổ chức ở địa phương để huy động đa dạng các nguồn lực tham gia tổ chức các hoạt động trải nghiệm ngoài nhà trường và hỗ trợ kinh phí, cơ sở vật chất nhà trường, xây dựng môi trường giáo dục lành mạnh, an toàn."
+        }
+      ],
+      "learning_objective": "Đối chiếu điều kiện tổ chức với khả năng huy động nguồn lực",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để đối chiếu điều kiện tổ chức với khả năng huy động nguồn lực."
+      },
+      "stem": "Trường muốn tổ chức một ngày hội nghề nhưng thiếu thiết bị. Cách làm nào vừa kiểm tra tính khả thi vừa thể hiện vai trò chủ động của trường trong phối hợp với địa phương?",
+      "options": [
+        {
+          "id": "o-cb97641eac",
+          "text": "Chọn quy mô trước rồi gửi thư mời các cơ sở"
+        },
+        {
+          "id": "o-d8956521c6",
+          "text": "Xếp lịch các lớp rồi giao phụ huynh lo thiết bị"
+        },
+        {
+          "id": "o-00111b7cf7",
+          "text": "Kiểm kê thiết bị rồi bàn với xưởng về hỗ trợ"
+        },
+        {
+          "id": "o-c73edda233",
+          "text": "Chờ địa phương cấp đủ thiết bị rồi mới khảo sát"
+        }
+      ],
+      "correct_option_ids": [
+        "o-00111b7cf7"
+      ],
+      "explanation": {
+        "correct": "Nhà trường cần phân tích nguồn lực sẵn có và trực tiếp phối hợp để tìm hỗ trợ. Chốt trước quy mô, thụ động chờ cấp hoặc giao trọn cho gia đình đều bỏ qua một yêu cầu.",
+        "distractors": {
+          "o-cb97641eac": "Chọn quy mô trước khi biết nguồn lực có thể làm kế hoạch vượt khả năng.",
+          "o-c73edda233": "Chờ cấp thiết bị bỏ qua vai trò chủ động của trường.",
+          "o-d8956521c6": "Chuyển trọn trách nhiệm cho gia đình chưa thể hiện việc cùng đánh giá nguồn lực."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q40",
+      "number": 40,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1381,
+          "end_line": 1381,
+          "quote": "Đặc điểm của Sinh hoạt dưới cờ là hoạt động mang tính tổng hợp, vừa có nghi lễ vừa có hoạt động mang tính hành chính và hoạt động giáo dục theo chủ đề trải nghiệm; Là hoạt động có tính linh hoạt về hình thức, phương pháp tổ chức cũng như nội dung hoạt động; Là hoạt động có tính định hướng, mở đầu cho chuỗi hoạt động trải nghiệm xuyên suốt tuần/tháng; Là hoạt động có nội dung mang tính chung cho tất cả học sinh ở các khối lớp trong nhà trường; nội dung thường gắn liền với các ngày lễ lớn trong năm."
+        },
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1387,
+          "end_line": 1387,
+          "quote": "Phần 1 là nội dung mang tính hành chính của lớp học gồm các nội dung như sơ kết hoạt động trong tuần của lớp, khen ngợi, nhắc nhở học sinh, chuẩn bị (phổ biến, thảo luận, bàn bạc về kế hoạch và biện pháp thực hiện nhiệm vụ) cho các hoạt động của tuần và tháng tiếp theo,..."
+        },
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1389,
+          "end_line": 1389,
+          "quote": "Phần 2 là nội dung hoạt động trải nghiệm theo chủ đề giáo dục (đã được xác định theo kế hoạch giáo dục hoạt động trải nghiệm của trường, lớp). Nội dung phần này đảm bảo tuân thủ chương trình Hoạt động trải nghiệm của khối, lớp ở cấp học để học sinh đạt được các yêu cầu cần đạt trong chương trình Hoạt động trải nghiệm. Bên cạnh đó, những nội dung liên quan đến giáo dục địa phương, các nội dung mang tính thời sự của lớp, trường và xã hội,... có thể được tích hợp và lồng ghép vào chủ đề."
+        }
+      ],
+      "learning_objective": "Phân biệt chức năng của ba phần sinh hoạt",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để phân biệt chức năng của ba phần sinh hoạt."
+      },
+      "stem": "Sáng thứ hai, toàn trường phát động chủ đề biết ơn. Cuối tuần, lớp sơ kết việc trực nhật rồi làm thiệp tri ân. Nếu chỉ xét phần hành chính của tiết sinh hoạt lớp, cần ghi nhận việc nào?",
+      "options": [
+        {
+          "id": "o-2daca4c613",
+          "text": "Phát động chủ đề trước toàn trường"
+        },
+        {
+          "id": "o-c47591def2",
+          "text": "Làm thiệp cảm ơn những người thân"
+        },
+        {
+          "id": "o-c5e02712e0",
+          "text": "Sơ kết việc trực nhật trong tuần"
+        },
+        {
+          "id": "o-679d0d8387",
+          "text": "Thảo luận cách viết lời tri ân"
+        }
+      ],
+      "correct_option_ids": [
+        "o-c5e02712e0"
+      ],
+      "explanation": {
+        "correct": "Sơ kết tuần thuộc phần hành chính. Phát động diễn ra dưới cờ, còn làm thiệp và trao đổi lời chúc phục vụ chủ đề giáo dục.",
+        "distractors": {
+          "o-2daca4c613": "Phát động toàn trường thuộc sinh hoạt dưới cờ.",
+          "o-c47591def2": "Làm thiệp là hoạt động giáo dục theo chủ đề.",
+          "o-679d0d8387": "Trao đổi lời tri ân phục vụ nội dung chủ đề."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q41",
+      "number": 41,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1393,
+          "end_line": 1393,
+          "quote": "Hoạt động giáo dục theo chủ đề là hoạt động bắt buộc, chủ đạo trong các loại hình tổ chức hoạt động trải nghiệm và chịu trách nhiệm chính trong đánh giá kết quả của học sinh theo mục tiêu, yêu cầu cần đạt của chương trình Hoạt động trải nghiệm (2018). Hoạt động giáo dục theo chủ đề bao gồm hai dạng hoạt động trải nghiệm thường xuyên và định kì:"
+        },
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1395,
+          "end_line": 1395,
+          "quote": "Hoạt động giáo dục theo chủ đề thường xuyên là hoạt động được tổ chức hằng tuần theo quy mô lớp, được xếp tiết trong thời khoá biểu diễn ra trong suốt thời gian của chủ đề (thường từ 3 đến 4 tuần). Hoạt động giáo dục theo chủ đề thường xuyên do giáo viên – nhà giáo dục thiết kế và tổ chức trên lớp theo các hoạt động của chủ đề giáo dục, đảm bảo quá trình hình thành phẩm chất và năng lực cho học sinh."
+        },
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1397,
+          "end_line": 1397,
+          "quote": "Hoạt động giáo dục theo chủ đề định kì được tổ chức theo một khoảng thời gian nhất định, ví như 1 hoạt động/học kì hoặc 2 hoạt động/học kì,... và thường được tổ chức theo quy mô khối lớp/trường (ví dụ: hoạt động tham quan, dã ngoại hay hoạt động trải nghiệm ở làng nghề địa phương). Hoạt động giáo dục theo chủ đề định kì thực hiện nội dung mang tính tổng hợp hơn, với không gian rộng hơn để học sinh được tăng cơ hội trải nghiệm cũng như thể hiện bản thân. Hoạt động trải nghiệm định kì đòi hỏi sự chuẩn bị kĩ về mục tiêu, nội dung hoạt động, phương thức, phương tiện và điều kiện thực hiện; về sự hỗ trợ, phối hợp của ban giám hiệu nhà trường, giáo viên chủ nhiệm và cha mẹ học sinh cũng như của cộng đồng."
+        },
+        {
+          "section": "5.3.5. Loại hình tổ chức hoạt động trải nghiệm",
+          "start_line": 1398,
+          "end_line": 1398,
+          "quote": "Trên cơ sở đã được chuẩn bị các kiến thức và kĩ năng từ những hoạt động giáo dục thường xuyên, hoạt động giáo dục định kì giúp học sinh có cơ hội trình diễn, thể hiện và tiếp tục củng cố, rèn luyện những gì học được trong môi trường sống động hơn, gần với cuộc sống thực hơn."
+        }
+      ],
+      "learning_objective": "Phân tích quan hệ giữa hoạt động thường xuyên và định kì",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân tích quan hệ giữa hoạt động thường xuyên và định kì."
+      },
+      "stem": "Trong ba tuần, lớp luyện cách phỏng vấn ở tiết chủ đề. Đến ngày hội của khối, các em phỏng vấn nghệ nhân. Ngày hội có tác dụng gì đối với phần đã luyện?",
+      "options": [
+        {
+          "id": "o-6aca5d3d29",
+          "text": "Tạo dịp thể hiện kĩ năng trong hoàn cảnh thực"
+        },
+        {
+          "id": "o-468cd29514",
+          "text": "Tách việc thực hành khỏi mục tiêu của chủ đề"
+        },
+        {
+          "id": "o-8a8e9b5867",
+          "text": "Chuyển hoạt động bắt buộc sang câu lạc bộ riêng"
+        },
+        {
+          "id": "o-6920e70cc3",
+          "text": "Thay thế các tiết rèn kĩ năng của cả lớp"
+        }
+      ],
+      "correct_option_ids": [
+        "o-6aca5d3d29"
+      ],
+      "explanation": {
+        "correct": "Hoạt động định kì tạo cơ hội thể hiện và củng cố điều đã chuẩn bị trong các tiết thường xuyên. Hai dạng hỗ trợ nhau.",
+        "distractors": {
+          "o-6920e70cc3": "Ngày hội cần đến kĩ năng đã luyện ở các tiết trước.",
+          "o-8a8e9b5867": "Đề bài chưa có câu lạc bộ hay sự thay đổi tính chất tham gia.",
+          "o-468cd29514": "Nhiệm vụ phỏng vấn vẫn bám sát mục tiêu đã luyện."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q42",
+      "number": 42,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1411,
+          "end_line": 1411,
+          "quote": "Phương pháp trắc nghiệm dùng để đánh giá nhận thức của học sinh về nội dung chủ đề, về cách thức và con đường thực hiện các chủ đề hoạt động trải nghiệm như: những hiểu biết về bản thân, về người khác về sự thay đổi của môi trường sống xung quanh, về nghề nghiệp trong xã hội,... Các công cụ thường sử dụng trong phương pháp trắc nghiệm là: bảng hỏi tự luận ngắn, bảng KWLH, bảng câu hỏi trắc nghiệm khách quan,..."
+        },
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1414,
+          "end_line": 1414,
+          "quote": "Phương pháp quan sát giúp giáo viên thu thập thông tin kịp thời, nhanh chóng nhưng kết quả quan sát phụ thuộc nhiều vào yếu tố chủ quan của người quan sát; Khối lượng quan sát không lớn, không toàn diện hoặc chỉ thu được những thông tin về biểu hiện trực tiếp, bề ngoài của đối tượng. Do đó, khi sử dụng cần xác định rõ mục đích, nội dung, trình tự quan sát, phương tiện quan sát và sử dụng phối hợp với các phương pháp khác để đảm bảo tính chính xác cao. Trong quan sát, giáo viên có thể sử dụng 3 loại công cụ để thu thập thông tin là: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm)."
+        },
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1416,
+          "end_line": 1416,
+          "quote": "Đây là phương pháp được sử dụng phổ biến khi cần lấy thông tin phản hồi từ đối tượng khảo sát với mục đích nhất định. Khảo sát phản hồi đo mức độ nhận thức của học sinh về nội dung khảo sát hoặc cũng có thể phân loại học sinh trong các nhóm hoạt động. Công cụ sử dụng cho phương pháp này thường là các bảng hỏi, bảng khảo sát, phiếu điều tra... để tìm hiểu về thái độ tham gia, mức độ quan tâm, động cơ, hứng thú... của học sinh khi tham gia hoạt động trải nghiệm. Các câu hỏi trong bảng hỏi được thiết kế theo kĩ thuật thiết kế câu hỏi trắc nghiệm khách quan."
+        },
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1426,
+          "end_line": 1426,
+          "quote": "Trong đánh giá kết quả hoạt động trải nghiệm của học sinh, phương pháp thu thập thông tin từ các bên liên quan có ý nghĩa quan trọng. Phương pháp này đòi hỏi các bên có liên quan đến chủ đề hoạt động trải nghiệm, trực tiếp làm việc với học sinh cùng thảo luận và thống nhất đưa ra đánh giá, nhận xét về học sinh. Phương pháp này sử dụng các công cụ như phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí..."
+        }
+      ],
+      "learning_objective": "Phân biệt danh mục công cụ đánh giá nhận thức và hành vi",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt danh mục công cụ đánh giá nhận thức và hành vi."
+      },
+      "stem": "Giáo viên muốn kiểm tra nhận thức về nghề bằng trắc nghiệm rồi ghi lại từng sự kiện khi quan sát học sinh thử việc. Cặp công cụ nào phù hợp theo thứ tự đó?",
+      "options": [
+        {
+          "id": "o-8127a4e10c",
+          "text": "Bảng KWLH và phiếu ghi chép"
+        },
+        {
+          "id": "o-fbcde813d4",
+          "text": "Bảng kiểm và phiếu phỏng vấn"
+        },
+        {
+          "id": "o-8b2c6e82ee",
+          "text": "Thang đo và bảng khảo sát"
+        },
+        {
+          "id": "o-e0a09c638b",
+          "text": "Bảng KWLH và phiếu điều tra"
+        }
+      ],
+      "correct_option_ids": [
+        "o-8127a4e10c"
+      ],
+      "explanation": {
+        "correct": "Bảng KWLH thuộc nhóm trắc nghiệm. Phiếu ghi chép lưu sự kiện thường nhật, còn phiếu điều tra thường dùng để lấy phản hồi. Bảng kiểm và thang đo có thể dùng khi quan sát.",
+        "distractors": {
+          "o-fbcde813d4": "Bảng kiểm thường dùng khi quan sát, phiếu phỏng vấn thiên về thu ý kiến.",
+          "o-8b2c6e82ee": "Thang đo và bảng khảo sát chưa đáp ứng yêu cầu ghi từng sự kiện quan sát được.",
+          "o-e0a09c638b": "Bảng KWLH phù hợp việc đầu, phiếu điều tra chủ yếu lấy phản hồi."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q43",
+      "number": 43,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1413,
+          "end_line": 1414,
+          "quote": "Phương pháp quan sát là cách thức giáo viên thu thập thông tin thông qua quan sát hành vi, thái độ của học sinh (quan sát quá trình) hoặc sản phẩm do học sinh làm ra (quan sát sản phẩm). Trong hoạt động trải nghiệm, chủ thể của hoạt động quan sát có thể là giáo viên, học sinh, cha mẹ học sinh và các lực lượng giáo dục khác.\nPhương pháp quan sát giúp giáo viên thu thập thông tin kịp thời, nhanh chóng nhưng kết quả quan sát phụ thuộc nhiều vào yếu tố chủ quan của người quan sát; Khối lượng quan sát không lớn, không toàn diện hoặc chỉ thu được những thông tin về biểu hiện trực tiếp, bề ngoài của đối tượng. Do đó, khi sử dụng cần xác định rõ mục đích, nội dung, trình tự quan sát, phương tiện quan sát và sử dụng phối hợp với các phương pháp khác để đảm bảo tính chính xác cao. Trong quan sát, giáo viên có thể sử dụng 3 loại công cụ để thu thập thông tin là: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm)."
+        },
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1420,
+          "end_line": 1420,
+          "quote": "Công cụ thường sử dụng trong phương pháp đánh giá sản phẩm học tập là bảng kiểm, thang đánh giá, phiếu đánh giá theo tiêu chí... Thông thường, một sản phẩm học tập được đánh giá dựa trên các tiêu chuẩn, tiêu chí về nội dung, hình thức của sản phẩm, bài thuyết trình hoặc mô tả về sản phẩm, tính hiệu quả của sản phẩm. Ở mỗi tiêu chí đánh giá này lại được chia thành các mức độ cụ thể từ cao đến thấp với những chỉ báo cụ thể cho từng mức độ."
+        }
+      ],
+      "learning_objective": "Phân biệt phương pháp theo đối tượng ghi nhận",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để phân biệt phương pháp theo đối tượng ghi nhận."
+      },
+      "stem": "Cùng dùng bảng kiểm, cô giáo đánh dấu mỗi lần học sinh nhường lượt trong nhóm, sau đó đánh dấu các thành phần có trên tờ gấp đã hoàn thiện. Hai lần đánh dấu lần lượt phục vụ việc gì?",
+      "options": [
+        {
+          "id": "o-bb57bf95f6",
+          "text": "Khảo sát phản hồi và đánh giá hồ sơ"
+        },
+        {
+          "id": "o-69a9f0aa3c",
+          "text": "Đánh giá hồ sơ và khảo sát phản hồi"
+        },
+        {
+          "id": "o-9bbeb50197",
+          "text": "Quan sát quá trình và đánh giá sản phẩm"
+        },
+        {
+          "id": "o-b759bbd123",
+          "text": "Đánh giá sản phẩm và quan sát quá trình"
+        }
+      ],
+      "correct_option_ids": [
+        "o-9bbeb50197"
+      ],
+      "explanation": {
+        "correct": "Lần đầu theo dõi hành vi đang diễn ra. Lần sau đối chiếu tờ gấp hoàn chỉnh với tiêu chí. Bảng kiểm có thể phục vụ cả hai mục đích.",
+        "distractors": {
+          "o-b759bbd123": "Hành vi nhường lượt diễn ra trong quá trình làm việc, còn tờ gấp là sản phẩm. Thứ tự đã bị đảo.",
+          "o-bb57bf95f6": "Học sinh chưa được hỏi ý kiến, một tờ gấp cũng chưa tạo thành hồ sơ tiến bộ.",
+          "o-69a9f0aa3c": "Lần đầu giáo viên theo dõi hành vi, lần sau chính giáo viên đối chiếu sản phẩm với tiêu chí."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q44",
+      "number": 44,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1420,
+          "end_line": 1420,
+          "quote": "Công cụ thường sử dụng trong phương pháp đánh giá sản phẩm học tập là bảng kiểm, thang đánh giá, phiếu đánh giá theo tiêu chí... Thông thường, một sản phẩm học tập được đánh giá dựa trên các tiêu chuẩn, tiêu chí về nội dung, hình thức của sản phẩm, bài thuyết trình hoặc mô tả về sản phẩm, tính hiệu quả của sản phẩm. Ở mỗi tiêu chí đánh giá này lại được chia thành các mức độ cụ thể từ cao đến thấp với những chỉ báo cụ thể cho từng mức độ."
+        },
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1423,
+          "end_line": 1423,
+          "quote": "Khi sử dụng phương pháp đánh giá hồ sơ tham gia hoạt động trải nghiệm, giáo viên cần xây dựng các loại hồ sơ, có các tiêu chí phù hợp và rõ ràng để đánh giá các loại hồ sơ học sinh. Các tiêu chí đánh giá từng sản phẩm trong hồ sơ tham gia hoạt động trải nghiệm cũng giống như các tiêu chí dùng trong bảng kiểm hay rubric (phiếu đánh giá theo tiêu chí). Đối với đánh giá toàn bộ hồ sơ thì việc xây dựng tiêu chí sẽ phức tạp hơn. Giáo viên phải xây dựng các tiêu chí tổng quát so sánh các bài làm trước và sau nó để có thể đánh giá tổng thể các sản phẩm trong đó."
+        }
+      ],
+      "learning_objective": "Xác định cấp độ mô tả trong phiếu đánh giá sản phẩm",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định cấp độ mô tả trong phiếu đánh giá sản phẩm."
+      },
+      "stem": "Một phiếu đánh giá đã có tiêu chí về nội dung, hình thức, thuyết trình và hiệu quả. Mỗi tiêu chí chỉ ghi tên bốn mức. Cần thêm gì để hai người chấm hiểu từng mức giống nhau?",
+      "options": [
+        {
+          "id": "o-fc95751be6",
+          "text": "Thứ tự các nhóm trình bày trước lớp"
+        },
+        {
+          "id": "o-f055b11998",
+          "text": "Chỉ báo cụ thể cho từng mức đạt"
+        },
+        {
+          "id": "o-a1acd3af72",
+          "text": "Tổng số sản phẩm của từng nhóm học"
+        },
+        {
+          "id": "o-f0586f84e6",
+          "text": "Danh sách người tham gia làm sản phẩm"
+        }
+      ],
+      "correct_option_ids": [
+        "o-f055b11998"
+      ],
+      "explanation": {
+        "correct": "Tên mức chưa mô tả biểu hiện cần quan sát. Chỉ báo cụ thể hóa từng mức của từng tiêu chí, còn các thông tin tổ chức không tạo ra chuẩn chấm.",
+        "distractors": {
+          "o-a1acd3af72": "Số sản phẩm là thông tin khối lượng, chưa mô tả chất lượng tại từng mức.",
+          "o-f0586f84e6": "Tên thành viên không xác định biểu hiện cần đạt.",
+          "o-fc95751be6": "Thứ tự báo cáo chỉ giúp điều hành buổi đánh giá."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q45",
+      "number": 45,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1423,
+          "end_line": 1423,
+          "quote": "Khi sử dụng phương pháp đánh giá hồ sơ tham gia hoạt động trải nghiệm, giáo viên cần xây dựng các loại hồ sơ, có các tiêu chí phù hợp và rõ ràng để đánh giá các loại hồ sơ học sinh. Các tiêu chí đánh giá từng sản phẩm trong hồ sơ tham gia hoạt động trải nghiệm cũng giống như các tiêu chí dùng trong bảng kiểm hay rubric (phiếu đánh giá theo tiêu chí). Đối với đánh giá toàn bộ hồ sơ thì việc xây dựng tiêu chí sẽ phức tạp hơn. Giáo viên phải xây dựng các tiêu chí tổng quát so sánh các bài làm trước và sau nó để có thể đánh giá tổng thể các sản phẩm trong đó."
+        },
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1424,
+          "end_line": 1424,
+          "quote": "Học sinh phải được tham gia vào quá trình đánh giá bằng hồ sơ, thể hiện ở chỗ họ được tham gia lựa chọn một số sản phẩm, công việc đã tiến hành để đưa vào hồ sơ của họ. Họ được yêu cầu suy ngẫm và viết những cảm nghĩ ngắn về những thay đổi trong sản phẩm, công việc mới so với giai đoạn trước. Học sinh phải tự đánh giá về từng sản phẩm của mình. Cần có các trao đổi ý kiến giữa giáo viên và học sinh về bài làm, sản phẩm của họ. Giáo viên hướng dẫn học sinh suy ngẫm và tự đánh giá, từ đó xác định những yếu tố học sinh cần cải thiện ở bài làm tiếp theo; kết hợp ý kiến hỗ trợ đánh giá của các lực lượng giáo dục khác."
+        }
+      ],
+      "learning_objective": "Phân biệt đánh giá cả hồ sơ với chấm từng sản phẩm",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để phân biệt đánh giá cả hồ sơ với chấm từng sản phẩm."
+      },
+      "stem": "Giáo viên đã chấm riêng bốn bản thiết kế của một em. Thao tác nào còn thiếu nếu muốn đánh giá toàn bộ hồ sơ về sự tiến bộ?",
+      "options": [
+        {
+          "id": "o-a30c7c15f1",
+          "text": "Tính điểm trung bình của bốn bản thiết kế"
+        },
+        {
+          "id": "o-da4020432b",
+          "text": "So sánh các bản qua những tiêu chí chung"
+        },
+        {
+          "id": "o-0699146daf",
+          "text": "Đếm số lần nộp đủ bản theo thời hạn"
+        },
+        {
+          "id": "o-b24caf574a",
+          "text": "Chọn bản cao điểm nhất làm kết quả cuối"
+        }
+      ],
+      "correct_option_ids": [
+        "o-da4020432b"
+      ],
+      "explanation": {
+        "correct": "Tiêu chí chung cho phép nhận ra thay đổi từ bản trước sang bản sau. Điểm trung bình hay điểm cao nhất làm mất thông tin về chiều hướng thay đổi.",
+        "distractors": {
+          "o-a30c7c15f1": "Trung bình làm mất thứ tự thời gian của các bản thiết kế.",
+          "o-b24caf574a": "Bản tốt nhất có thể xuất hiện trước bản cuối cùng.",
+          "o-0699146daf": "Nộp đúng hạn phản ánh tiến độ, chưa cho biết chất lượng thay đổi thế nào."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q46",
+      "number": 46,
+      "type": "single",
+      "sources": [
+        {
+          "section": "5.4. Phương pháp đánh giá kết quả hoạt động trải nghiệm",
+          "start_line": 1426,
+          "end_line": 1426,
+          "quote": "Trong đánh giá kết quả hoạt động trải nghiệm của học sinh, phương pháp thu thập thông tin từ các bên liên quan có ý nghĩa quan trọng. Phương pháp này đòi hỏi các bên có liên quan đến chủ đề hoạt động trải nghiệm, trực tiếp làm việc với học sinh cùng thảo luận và thống nhất đưa ra đánh giá, nhận xét về học sinh. Phương pháp này sử dụng các công cụ như phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí..."
+        }
+      ],
+      "learning_objective": "Xác định điều kiện của phương pháp trao đổi ý kiến",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để xác định điều kiện của phương pháp trao đổi ý kiến."
+      },
+      "stem": "Để đánh giá học sinh bằng phương pháp trao đổi ý kiến của các bên liên quan trong buổi làm vườn, cô giáo phụ trách nên chọn cách nào?",
+      "options": [
+        {
+          "id": "o-040ddf8192",
+          "text": "Cô lấy trung bình điểm từ hai người trực tiếp hướng dẫn"
+        },
+        {
+          "id": "o-09addbd01f",
+          "text": "Cô và khách đến xem cuối buổi cùng thống nhất nhận xét"
+        },
+        {
+          "id": "o-d64fadbe2a",
+          "text": "Cô và người trực tiếp hướng dẫn cùng thống nhất nhận xét"
+        },
+        {
+          "id": "o-0061a73a0e",
+          "text": "Cô chép riêng ý kiến của hai người trực tiếp hướng dẫn"
+        }
+      ],
+      "correct_option_ids": [
+        "o-d64fadbe2a"
+      ],
+      "explanation": {
+        "correct": "Người nhận xét cần trực tiếp làm việc với học sinh và cùng bàn để thống nhất. Lấy trung bình hay ghép các ý kiến riêng chưa có bước thảo luận.",
+        "distractors": {
+          "o-040ddf8192": "Lấy trung bình bỏ qua bước thảo luận để thống nhất.",
+          "o-09addbd01f": "Khách đến xem chưa trực tiếp làm việc với học sinh.",
+          "o-0061a73a0e": "Ghi lại ý kiến riêng mới là thu thập thông tin, chưa có nhận định chung."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q47",
+      "number": 47,
+      "type": "true_false",
+      "sources": [
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1480,
+          "end_line": 1480,
+          "quote": "Hoạt động đánh giá và kết thúc chủ đề: Đánh giá học sinh đạt được mức độ nào so với yêu cầu cần đạt của chủ đề và từng hoạt động. Học sinh nhận ra những điểm yếu, điểm mạnh để có kế hoạch rèn luyện tiếp theo. Có thể thiết kế các hoạt động đánh giá thứ 5 sau mỗi hoạt động 2, 3, 4. Giáo viên hướng dẫn học sinh tổng kết, đánh giá toàn bộ nội dung hoạt động của chủ đề."
+        }
+      ],
+      "learning_objective": "Xác định tính linh hoạt của thời điểm đánh giá",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định tính linh hoạt của thời điểm đánh giá."
+      },
+      "stem": "Nếu đã có phần đánh giá cuối chủ đề thì việc bố trí thêm đánh giá ngay sau hoạt động khám phá là trái với tiến trình thiết kế.",
+      "options": [
+        {
+          "id": "o-ac4b12d4ab",
+          "text": "Đúng"
+        },
+        {
+          "id": "o-d25ab5452e",
+          "text": "Sai"
+        }
+      ],
+      "correct_option_ids": [
+        "o-d25ab5452e"
+      ],
+      "explanation": {
+        "correct": "Có thể tổ chức đánh giá sau các hoạt động thứ hai, thứ ba và thứ tư. Việc này vẫn cho phép tổng kết chung khi kết thúc chủ đề.",
+        "distractors": {
+          "o-ac4b12d4ab": "Có thể tổ chức đánh giá sau các hoạt động thứ hai, thứ ba và thứ tư. Việc này vẫn cho phép tổng kết chung khi kết thúc chủ đề."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q48",
+      "number": 48,
+      "type": "true_false",
+      "sources": [
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1488,
+          "end_line": 1488,
+          "quote": "Nếu hoạt động vận dụng được thiết kế theo hướng cho học sinh về nhà làm thì giáo viên vẫn thiết kế tiến trình theo dõi, đánh giá kết quả thực hiện nhiệm vụ như: nộp bài qua email/zalo của lớp; nộp bài vào giờ học kế tiếp; chọn ngẫu nhiên một số học sinh trình bày kết quả..."
+        }
+      ],
+      "learning_objective": "Xác định trách nhiệm theo dõi nhiệm vụ ở nhà",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cần phân biệt các chi tiết gần nhau để xác định trách nhiệm theo dõi nhiệm vụ ở nhà."
+      },
+      "stem": "Giáo viên có thể chọn ngẫu nhiên một số học sinh trình bày kết quả vận dụng ở nhà nếu đã dự kiến cách theo dõi, đánh giá nhiệm vụ.",
+      "options": [
+        {
+          "id": "o-adc532752a",
+          "text": "Đúng"
+        },
+        {
+          "id": "o-e0a54bb66c",
+          "text": "Sai"
+        }
+      ],
+      "correct_option_ids": [
+        "o-adc532752a"
+      ],
+      "explanation": {
+        "correct": "Ngoài nhận bài qua kênh của lớp hoặc vào giờ kế tiếp, giáo viên có thể chọn học sinh trình bày. Địa điểm thực hiện thay đổi nhưng vẫn cần theo dõi kết quả.",
+        "distractors": {
+          "o-e0a54bb66c": "Ngoài nhận bài qua kênh của lớp hoặc vào giờ kế tiếp, giáo viên có thể chọn học sinh trình bày. Địa điểm thực hiện thay đổi nhưng vẫn cần theo dõi kết quả."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q49",
+      "number": 49,
+      "type": "multi",
+      "sources": [
+        {
+          "section": "5.6.4. Chuẩn bị tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1464,
+          "end_line": 1464,
+          "quote": "Về phía giáo viên: Nắm vững các nội dung, hình thức hoạt động đã được xác định và dự kiến tiến trình hoạt động; Dự kiến thời gian, địa điểm tổ chức hoạt động, lực lượng mời tham gia hoạt động; Dự kiến phương tiện, điều kiện cần thiết cho hoạt động hiệu quả; Dự kiến phân công nhiệm vụ cho cá nhân, nhóm, tổ và thời gian hoàn thành công tác chuẩn bị; Dự kiến những hoạt động của giáo viên và học sinh với sự tương tác tích cực; Lập kế hoạch, chương trình cho hoạt động."
+        },
+        {
+          "section": "5.6.4. Chuẩn bị tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1466,
+          "end_line": 1466,
+          "quote": "Về phía học sinh: Khi được giao nhiệm vụ, tập thể lớp, cơ quan tự quản lớp hay các tổ, nhóm cần bàn bạc một cách dân chủ và chủ động phân công những công việc cụ thể cho từng cá nhân, tổ và nhóm; trao đổi, bàn bạc để xây dựng kế hoạch triển khai công tác chuẩn bị. Trong quá trình đó, giáo viên cần tăng cường sự theo dõi sát sao, kiểm tra và giúp đỡ kịp thời, giải quyết những vướng mắc để hoàn thành tốt khâu chuẩn bị, tránh phó mặc hoặc qua loa, đại khái."
+        }
+      ],
+      "learning_objective": "Phân biệt công việc của giáo viên và của nhóm học sinh",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để phân biệt công việc của giáo viên và của nhóm học sinh."
+      },
+      "stem": "Trong khâu chuẩn bị chủ đề ở bảo tàng, những việc nào thuộc phần giáo viên cần dự kiến cho cả lớp?",
+      "options": [
+        {
+          "id": "o-5790afbf7b",
+          "text": "Bầu người phụ trách ghi chép trong từng nhóm"
+        },
+        {
+          "id": "o-3ff041857b",
+          "text": "Biểu quyết phân chia công việc trong từng tổ"
+        },
+        {
+          "id": "o-6d85cebfd1",
+          "text": "Xác định lực lượng cần mời cùng tham gia"
+        },
+        {
+          "id": "o-2fe02912ce",
+          "text": "Xác định phương tiện và thời hạn chuẩn bị"
+        }
+      ],
+      "correct_option_ids": [
+        "o-6d85cebfd1",
+        "o-2fe02912ce"
+      ],
+      "explanation": {
+        "correct": "Giáo viên dự kiến lực lượng, điều kiện và thời hạn chung. Các nhóm cần bàn bạc, tự phân công, còn giáo viên theo dõi và hỗ trợ.",
+        "distractors": {
+          "o-5790afbf7b": "Chọn người ghi chép là việc phân công trong từng nhóm.",
+          "o-3ff041857b": "Biểu quyết phân việc thuộc phạm vi tự tổ chức của từng tổ."
+        }
+      }
+    },
+    {
+      "id": "gdh-c05-q50",
+      "number": 50,
+      "type": "multi",
+      "sources": [
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1482,
+          "end_line": 1482,
+          "quote": "Trên cơ sở chuỗi hoạt động học tập ở trên, giáo viên tiến hành thiết kế cách thức tổ chức học tập, trải nghiệm cụ thể theo mỗi hoạt động. Thiết kế tiến trình tổ chức mỗi hoạt động học tập bao gồm: (1) Chuyển giao nhiệm vụ; (2) Thực hiện nhiệm vụ; (3) Báo cáo, thảo luận; (4) Nhận xét, kết luận, đánh giá, cụ thể:"
+        },
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1484,
+          "end_line": 1484,
+          "quote": "Chuyển giao nhiệm vụ học tập: Giáo viên giao nhiệm vụ học tập rõ ràng và phù hợp với khả năng của học sinh, thể hiện ở việc nêu vấn đề, hướng dẫn cách thực hiện và yêu cầu về sản phẩm mà học sinh phải hoàn thành khi thực hiện nhiệm vụ; hình thức giao nhiệm vụ sinh động, hấp dẫn, kích thích được hứng thú học tập của học sinh; đảm bảo cho tất cả học sinh tiếp nhận và sẵn sàng thực hiện nhiệm vụ."
+        },
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1486,
+          "end_line": 1486,
+          "quote": "Thực hiện nhiệm vụ học tập: Giáo viên định hướng, tổ chức, hỗ trợ học sinh thực hiện nhiệm vụ như gợi ý, hướng dẫn cách thức thực hiện nhiệm vụ; giải quyết các mâu thuẫn nảy sinh; lưu ý những cá nhân hoặc nhóm có kết quả đúng/chưa đúng, kết quả hay/chưa hay, kết quả khác biệt... Học sinh thực hiện nhiệm vụ được giao, hợp tác, giúp đỡ nhau khi thực hiện nhiệm vụ học tập. Giáo viên khuyến khích học sinh hợp tác, giúp đỡ nhau khi thực hiện nhiệm vụ học tập; phát hiện những khó khăn của học sinh và có biện pháp hỗ trợ kịp thời, phù hợp, hiệu quả."
+        },
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1488,
+          "end_line": 1488,
+          "quote": "Báo cáo, thảo luận: Giáo viên dự kiến hình thức trình bày kết quả thực hiện nhiệm vụ phù hợp với nội dung học tập và kĩ thuật tích cực được sử dụng; khuyến khích cho học sinh trao đổi, thảo luận với nhau về nội dung học tập; xử lí những tình huống sư phạm nảy sinh một cách hợp lí. Nếu hoạt động vận dụng được thiết kế theo hướng cho học sinh về nhà làm thì giáo viên vẫn thiết kế tiến trình theo dõi, đánh giá kết quả thực hiện nhiệm vụ như: nộp bài qua email/zalo của lớp; nộp bài vào giờ học kế tiếp; chọn ngẫu nhiên một số học sinh trình bày kết quả..."
+        },
+        {
+          "section": "5.6.5. Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+          "start_line": 1490,
+          "end_line": 1490,
+          "quote": "Nhận xét, đánh giá, kết luận: Giáo viên dự kiến phân tích, nhận xét, đánh giá kết quả thực hiện nhiệm vụ và những ý kiến trao đổi, thảo luận của học sinh nhằm giúp học sinh có hứng thú, niềm tin trong học tập, cải thiện được kết quả học tập; chính xác hóa các kiến thức mà học sinh đã học được thông qua hoạt động. Về phương án đánh giá: phải thiết kế công cụ đánh giá cụ thể để đánh giá mức độ đạt được năng lực đặc thù thông qua sản phẩm theo mỗi hoạt động học tập/trải nghiệm của học sinh, đánh giá các năng lực chung và phẩm chất. Trong quá trình tổ chức các hoạt động trải nghiệm cụ thể, giáo viên cần sử dụng kĩ thuật phản hồi tích cực nhằm khuyến khích, tạo động lực cho học sinh trong quá trình học tập."
+        }
+      ],
+      "learning_objective": "Phân biệt các bước bên trong một hoạt động",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Cần kiểm tra đồng thời các điều kiện để phân biệt các bước bên trong một hoạt động."
+      },
+      "stem": "Trong lúc các nhóm đang thực hiện nhiệm vụ và chưa báo cáo, giáo viên cần chú ý những việc nào của chính bước này?",
+      "options": [
+        {
+          "id": "o-2f7836f65e",
+          "text": "Hỗ trợ xử lí mâu thuẫn giữa các bạn"
+        },
+        {
+          "id": "o-9052deeb30",
+          "text": "Lưu ý những nhóm có kết quả khác biệt"
+        },
+        {
+          "id": "o-f8ed236fcc",
+          "text": "Tổng kết kiến thức từ báo cáo của lớp"
+        },
+        {
+          "id": "o-27d5376f01",
+          "text": "Phát hiện khó khăn để hỗ trợ kịp thời"
+        }
+      ],
+      "correct_option_ids": [
+        "o-27d5376f01",
+        "o-9052deeb30",
+        "o-2f7836f65e"
+      ],
+      "explanation": {
+        "correct": "Khi nhóm đang làm, giáo viên phát hiện khó khăn, chú ý kết quả khác biệt và giúp giải quyết mâu thuẫn. Chính xác hóa tri thức thuộc bước nhận xét, kết luận.",
+        "distractors": {
+          "o-f8ed236fcc": "Tổng kết dựa trên báo cáo chỉ có thể diễn ra sau khi các nhóm trình bày."
+        }
+      }
+    }
+  ]
+}
