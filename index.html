@@ -195,6 +195,35 @@ h1 { margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
 /* Phần III */
 #phan-3 { margin-top: 32px; color: var(--accent); scroll-margin-top: 20px; }
 .practice-hint { color: var(--text-secondary); font-size: 14px; line-height: 1.55; margin: 0 0 20px; }
+.practice-bar {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 4;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: var(--surface); padding: 8px 0; margin-bottom: 14px; border-bottom: 1px solid var(--divider);
+}
+.practice-counts { display: flex; gap: 16px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.practice-counts span { white-space: nowrap; }
+.practice-counts b { font-size: 17px; }
+.practice-counts .correct { color: var(--success); }
+.practice-counts .wrong { color: var(--danger); }
+#practice-wrong-only {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 44px; border-radius: 12px; border: 1px solid var(--divider); padding: 6px 12px;
+    background: var(--surface-2); color: var(--text-primary); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+}
+#practice-wrong-only::before {
+    content: ""; flex: none; width: 30px; height: 18px; border-radius: 20px;
+    background: radial-gradient(circle at 9px 50%, white 6px, transparent 7px) var(--text-secondary);
+}
+#practice-wrong-only[aria-pressed="true"] { color: var(--danger); border-color: currentColor; background: var(--danger-soft); }
+#practice-wrong-only[aria-pressed="true"]::before {
+    background: radial-gradient(circle at 21px 50%, white 6px, transparent 7px) var(--danger);
+}
+#quiz-screen:not(.has-timer) .question-block { scroll-margin-top: calc(82px + env(safe-area-inset-top)); }
+@media (max-width: 620px) {
+    .practice-counts { gap: clamp(5px, 2.5vw, 12px); font-size: 12px; text-align: center; }
+    .practice-counts b { display: block; margin-top: 2px; }
+    #practice-wrong-only { font-size: 13px; padding: 5px 8px; gap: 6px; }
+}
 #quiz-screen .option.right, #question-palette [data-status="correct"] {
     color: var(--success); background: var(--success-soft); border-color: var(--success);
 }
@@ -877,6 +906,15 @@ html[data-festive="off"] .exam-card.done:hover { box-shadow: 0 10px 28px rgba(0,
         <div class="quiz-main">
             <button type="button" class="quiz-back" onclick="exitQuiz()">← Danh sách đề</button>
             <h2 id="exam-title" style="margin-top:0; border-bottom:1px solid var(--divider); padding-bottom:14px; font-size:20px; font-weight:700;">Đề thi</h2>
+            <div class="practice-bar" id="practice-bar" hidden>
+                <div class="practice-counts" role="status" aria-atomic="true">
+                    <span class="correct">Đúng <b id="practice-correct">0</b></span>
+                    <span class="wrong">Sai <b id="practice-wrong">0</b></span>
+                    <span>Chưa làm <b id="practice-blank">0</b></span>
+                </div>
+                <button id="practice-wrong-only" type="button" aria-pressed="false" aria-controls="question-container question-palette">Chỉ hiện câu sai</button>
+            </div>
+            <p class="review-empty" id="practice-empty" role="status" hidden>Hiện không có câu sai. Tắt bộ lọc để xem tất cả câu hỏi.</p>
             <div id="question-container"></div>
             <div class="quiz-end-actions">
                 <button type="button" class="btn-submit-sidebar" onclick="submitQuiz()">Nộp bài</button>
@@ -2767,6 +2805,7 @@ const examReview = setupQuizReview(document.getElementById("exam-review"));
 
 const state = {
     practiceId: null,
+    wrongOnly: false,
     title: "",
     questions: [],
     answers: {},
@@ -3993,7 +4032,7 @@ function renderPracticeSection(bankSize) {
     function card(id, title, start, style = "") {
         const draft = Store.getPractice(id);
         const subtitle = draft
-            ? "Ôn tiếp · " + Object.keys(draft.answers).length + "/" + draft.questions.length + " câu"
+            ? "Ôn tiếp · " + Object.keys(draft.answers).length + "/" + draft.questions.length + " · Sai " + countWrong(draft)
             : "Xem đáp án từng câu";
         return examCard(title, subtitle, "exam-card" + style, () => {
             if (isLoadingData) return;
@@ -4205,6 +4244,7 @@ function beginExam(title, rawQuestions, practiceId = null) {
 
     const minutes = Math.max(5, Math.round(CONFIG.durationMinutes * rawQuestions.length / CONFIG.questionsPerExam));
     state.practiceId = practiceId;
+    state.wrongOnly = false;
     state.title = practiceId && !title.startsWith("Ôn tập · ") ? "Ôn tập · " + title : title;
     state.questions = rawQuestions.map(shuffleQuestionOptions);
     state.answers = {};
@@ -4227,6 +4267,7 @@ function resumeSession() {
 
 function restoreSession(s, practiceId = null) {
     state.practiceId = practiceId;
+    state.wrongOnly = Boolean(practiceId && s.wrongOnly && countWrong(s));
     state.title = s.title;
     state.questions = s.questions;
     state.answers = s.answers || {};
@@ -4239,9 +4280,9 @@ function restoreSession(s, practiceId = null) {
 
 function persistSession(pause = false) {
     if (state.practiceId) {
-        const { title, questions, answers, index } = state;
+        const { title, questions, answers, index, wrongOnly } = state;
         if (!Object.keys(answers).length) return true;
-        return Store.setPractice(state.practiceId, { title, questions, answers, index });
+        return Store.setPractice(state.practiceId, { title, questions, answers, index, wrongOnly });
     }
     return Store.setSession({
         title: state.title,
@@ -4260,6 +4301,8 @@ function renderQuiz() {
     const practice = Boolean(state.practiceId);
     const screen = document.getElementById("quiz-screen");
     screen.classList.toggle("has-timer", !practice);
+    document.getElementById("practice-bar").hidden = !practice;
+    document.getElementById("practice-empty").hidden = true;
     document.getElementById("timer-box").hidden = practice;
     screen.querySelector(".btn-submit-sidebar").textContent = practice ? "Kết thúc ôn tập" : "Nộp bài";
     toggleScreen("quiz-screen");
@@ -4292,7 +4335,8 @@ function renderQuiz() {
     }).join("");
 
     if (practice) state.questions.forEach((_, i) => showPracticeAnswer(i));
-    highlightCurrent(state.index);
+    if (practice) applyPracticeFilter();
+    else highlightCurrent(state.index);
     updateProgress();
     if (practice) clearInterval(state.timer);
     else startTimer();
@@ -4344,14 +4388,52 @@ function showPracticeAnswer(index) {
         practiceAnalysis(q, picked);
 }
 
+function countWrong({ questions, answers }) {
+    return questions.filter(q => answers[q.id] !== undefined && answers[q.id] !== q.answer).length;
+}
+
+// Chỉ đổi phần hiển thị. Giữ nguyên số câu, đáp án và thứ tự của toàn đề.
+function applyPracticeFilter(preferred = state.index) {
+    const blocks = document.getElementById("question-container").children;
+    const buttons = document.getElementById("question-palette").children;
+    document.getElementById("practice-wrong-only").setAttribute("aria-pressed", String(state.wrongOnly));
+    let first = -1, next = -1;
+    for (let i = 0; i < blocks.length; i++) {
+        const hide = state.wrongOnly && blocks[i].dataset.status !== "wrong";
+        blocks[i].hidden = buttons[i].hidden = hide;
+        if (!hide) {
+            if (first < 0) first = i;
+            if (next < 0 && i >= preferred) next = i;
+        }
+    }
+    document.getElementById("practice-empty").hidden = first >= 0;
+    if (first >= 0) setCurrent(next >= 0 ? next : first);
+    return first >= 0;
+}
+
+document.getElementById("practice-wrong-only").addEventListener("click", () => {
+    if (!state.practiceId) return;
+    state.wrongOnly = !state.wrongOnly;
+    if (applyPracticeFilter(state.wrongOnly ? 0 : state.index)) scrollToQuestion(state.index);
+    if (!persistSession()) toast("Chưa lưu được tiến độ ôn trên máy này.", "warn");
+});
+
 function updateProgress() {
     const done = state.questions.filter(function (q) { return state.answers[q.id] !== undefined; }).length;
     const pct = state.questions.length ? (done / state.questions.length) * 100 : 0;
     document.getElementById("progress-fill").style.width = pct + "%";
     document.getElementById("progress-label").textContent = "Đã làm " + done + "/" + state.questions.length + " câu";
+    if (state.practiceId) {
+        const wrong = countWrong(state);
+        document.getElementById("practice-wrong").textContent = wrong;
+        document.getElementById("practice-correct").textContent = done - wrong;
+        document.getElementById("practice-blank").textContent = state.questions.length - done;
+        document.getElementById("progress-label").textContent += " · Sai " + wrong;
+    }
 }
 
 function saveAnswer(index, optIndex) {
+    if (state.wrongOnly && document.getElementById("q-block-" + index).hidden) return;
     const q = state.questions[index];
     state.answers[q.id] = optIndex;
 
@@ -4366,6 +4448,13 @@ function saveAnswer(index, optIndex) {
     setCurrent(index);
     if (state.practiceId) showPracticeAnswer(index);
     updateProgress();
+    if (state.wrongOnly && optIndex === q.answer) {
+        if (applyPracticeFilter()) {
+            scrollToQuestion(state.index);
+        } else {
+            document.getElementById("practice-wrong-only").focus();
+        }
+    }
     if (!persistSession() && state.practiceId) toast("Chưa lưu được tiến độ ôn trên máy này.", "warn");
 }
 
@@ -4376,7 +4465,7 @@ function setCurrent(index) {
 
 function scrollToQuestion(index) {
     const block = document.getElementById("q-block-" + index);
-    if (!block) return;
+    if (!block || block.hidden) return;
     if (quizTools.close()) {
         block.tabIndex = -1;
         block.focus({ preventScroll: true });
@@ -4408,16 +4497,19 @@ function handleKeyboardInput(e) {
 
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].indexOf(e.code) > -1) e.preventDefault();
 
-    if (e.code === "ArrowRight") {
-        if (state.index < state.questions.length - 1) scrollToQuestion(state.index + 1);
-    } else if (e.code === "ArrowLeft") {
-        if (state.index > 0) scrollToQuestion(state.index - 1);
+    if (e.code === "ArrowRight" || e.code === "ArrowLeft") {
+        const step = e.code === "ArrowRight" ? 1 : -1;
+        const blocks = document.getElementById("question-container").children;
+        let i = state.index + step;
+        while (blocks[i]?.hidden) i += step;
+        if (blocks[i]) scrollToQuestion(i);
     } else if (e.code === "ArrowDown" || e.code === "ArrowUp") {
         moveSelection(e.code === "ArrowDown" ? 1 : -1);
     }
 }
 
 function moveSelection(step) {
+    if (state.wrongOnly && document.getElementById("q-block-" + state.index).hidden) return;
     const q = state.questions[state.index];
     if (!q) return;
     const count = q.options.length;
@@ -4458,6 +4550,10 @@ function submitQuiz(auto) {
             const blanks = state.questions.filter(function (q) { return state.answers[q.id] === undefined; }).length;
             const action = state.practiceId ? "Vẫn kết thúc ôn tập?" : "Vẫn nộp bài?";
             if (!confirm("Còn " + blanks + " câu chưa chọn đáp án (câu đầu tiên là câu " + (missing + 1) + ").\n" + action)) {
+                if (state.wrongOnly) {
+                    state.wrongOnly = false;
+                    applyPracticeFilter();
+                }
                 scrollToQuestion(missing);
                 return;
             }
